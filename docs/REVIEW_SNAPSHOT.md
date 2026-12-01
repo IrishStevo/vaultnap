@@ -2,8 +2,8 @@
 
 This file records the **exact all-time Steam review totals** behind the `Percent` and `Count` columns of [Possible Games and Early Access](../games/README.md). This is a **dated snapshot**, not a continuously updated feed.
 
-- **Active coverage:** 98 Possible Games + 41 Early Access = **139 games**, each represented once and ordered as in the catalog.
-- **Measurement dates:** 132 direct Steam all-time summaries and six indexed Steam all-time summaries retrieved on **November 30, 2026**; indexed pages may lag (Dying Light ~2 weeks, Borderlands 3 ~1 week, The Division 2 ~5 days, Call of Duty: Modern Warfare 4 ~1 week, Dune: Awakening same day, Ghost Recon Breakpoint ~1 week). Gears of War: E-Day retains its November 8 observation because current direct and reliable indexed figures were unavailable. See individual scope, access and date columns. Undead Development 2 now has a published percentage.
+- **Active coverage:** 101 Possible Games + 46 Early Access = **147 games**, each represented once and ordered as in the catalog.
+- **Measurement dates:** 140 direct Steam all-time summaries and six indexed Steam all-time summaries retrieved on **November 30, 2026**; indexed pages may lag (Dying Light ~2 weeks, Borderlands 3 ~1 week, The Division 2 ~5 days, Call of Duty: Modern Warfare 4 ~1 week, Dune: Awakening same day, Ghost Recon Breakpoint ~1 week). Gears of War: E-Day retains its November 8 observation because current direct and reliable indexed figures were unavailable. See individual scope, access and date columns. Undead Development 2 now has a published percentage.
 - **Review scope:** Prefer Steam's *all-time English-language* positive percentage and exact count; otherwise use all-time *Overall*. `Indexed Steam` indicates an indexed official Steam result was used because direct reading was unavailable or age-gated, and indexing may lag the observation date. No recent-30-day totals were substituted.
 - **Precision:** Exact count below 1,000, otherwise one decimal `k` with half-up rounding in `games/README.md`. Ranking always uses exact review counts as tiebreakers.
 - **Source:** Each record's primary source is `https://store.steampowered.com/app/<Steam App ID>/`; game-specific indexed Steam listings supplied age-gated reviews. Individual historical timestamps are preserved when current values are unavailable.
@@ -41,6 +41,7 @@ This file records the **exact all-time Steam review totals** behind the `Percent
 | Possible Games | PowerWash Simulator 2 | 2968420 | 92% | 7,688 | English | Steam | 2026-11-30 |
 | Possible Games | Escape Simulator 2 | 2879840 | 92% | 2,116 | English | Steam | 2026-11-30 |
 | Possible Games | Astroneer | 361420 | 91% | 54,257 | English | Steam | 2026-11-30 |
+| Possible Games | Mycopunk | 3247750 | 91% | 3,972 | English | Steam | 2026-11-30 |
 | Possible Games | Unrailed 2: Back on Track | 2211170 | 91% | 882 | English | Steam | 2026-11-30 |
 | Possible Games | V Rising | 1604030 | 90% | 55,381 | English | Steam | 2026-11-30 |
 | Possible Games | Scrap Mechanic | 387990 | 90% | 48,589 | English | Steam | 2026-11-30 |
@@ -55,6 +56,7 @@ This file records the **exact all-time Steam review totals** behind the `Percent
 | Possible Games | Pulsar: Lost Colony | 252870 | 89% | 3,746 | English | Steam | 2026-11-30 |
 | Possible Games | Sons Of The Forest | 1326470 | 88% | 119,917 | English | Steam | 2026-11-30 |
 | Possible Games | Starbound | 211820 | 88% | 51,888 | English | Steam | 2026-11-30 |
+| Possible Games | Escape the Backrooms | 1943950 | 88% | 47,692 | English | Steam | 2026-11-30 |
 | Possible Games | GTFO | 493520 | 88% | 25,873 | English | Steam | 2026-11-30 |
 | Possible Games | Guild Wars 2 | 1284210 | 88% | 19,535 | English | Steam | 2026-11-30 |
 | Possible Games | For The King | 527230 | 88% | 11,727 | English | Steam | 2026-11-30 |
@@ -65,6 +67,7 @@ This file records the **exact all-time Steam review totals** behind the `Percent
 | Possible Games | Ale & Tale Tavern | 2683150 | 87% | 4,227 | English | Steam | 2026-11-30 |
 | Possible Games | Abyssus | 1721110 | 87% | 3,724 | English | Steam | 2026-11-30 |
 | Possible Games | House Flipper 2 | 1190970 | 86% | 9,905 | English | Steam | 2026-11-30 |
+| Possible Games | Zombie Army 4: Dead War | 694280 | 86% | 3,254 | English | Steam | 2026-11-30 |
 | Possible Games | Green Hell | 815370 | 85% | 27,803 | English | Steam | 2026-11-30 |
 | Possible Games | State of Decay 2 | 495420 | 85% | 22,429 | English | Steam | 2026-11-30 |
 | Possible Games | Ravenswatch | 2071280 | 85% | 8,672 | English | Steam | 2026-11-30 |
@@ -111,6 +114,7 @@ This file records the **exact all-time Steam review totals** behind the `Percent
 | Possible Games | Gears of War: E-Day | 3010850 | 70% | 8,127 | English | Steam | 2026-11-08 |
 | Possible Games | Call of Duty: Modern Warfare 4 | 4435490 | 68% | 6,618 | English | Indexed Steam | 2026-11-30 |
 | Possible Games | Battlefield 6 | 2807960 | 65% | 159,600 | English | Steam | 2026-11-30 |
+| Early Access | Fearwoods | 3296990 | 100% | 18 | Overall | Steam | 2026-11-30 |
 | Early Access | R.E.P.O. | 3241660 | 96% | 143,889 | English | Steam | 2026-11-30 |
 | Early Access | Far Far West | 3124540 | 96% | 23,635 | English | Steam | 2026-11-30 |
 | Early Access | Phasmophobia | 739630 | 94% | 361,751 | English | Steam | 2026-11-30 |
@@ -118,11 +122,14 @@ This file records the **exact all-time Steam review totals** behind the `Percent
 | Early Access | Subnautica 2 | 1962700 | 93% | 78,947 | English | Steam | 2026-11-30 |
 | Early Access | Windblown | 1911610 | 92% | 5,001 | English | Steam | 2026-11-30 |
 | Early Access | Swords 'n Magic and Stuff | 810040 | 92% | 890 | Overall | Steam | 2026-11-30 |
+| Early Access | Malignus | 4672030 | 91% | 142 | Overall | Steam | 2026-11-30 |
 | Early Access | Undead Development 2 | 1587920 | 91% | 23 | Overall | Steam | 2026-11-30 |
+| Early Access | GRAVHOUNDS | 2440760 | 90% | 602 | Overall | Steam | 2026-11-30 |
 | Early Access | Vein | 1857950 | 89% | 8,958 | English | Steam | 2026-11-30 |
 | Early Access | Windrose | 3041230 | 88% | 29,854 | English | Steam | 2026-11-30 |
 | Early Access | Roadside Research | 3643170 | 88% | 2,593 | English | Steam | 2026-11-30 |
 | Early Access | Romestead | 1805320 | 88% | 1,485 | English | Steam | 2026-11-30 |
+| Early Access | Tinkerlands | 2617700 | 88% | 806 | English | Steam | 2026-11-30 |
 | Early Access | Grounded 2 | 2661300 | 87% | 13,791 | English | Steam | 2026-11-30 |
 | Early Access | Jump Space | 1757300 | 87% | 8,599 | English | Steam | 2026-11-30 |
 | Early Access | Cure - A Hospital Simulator | 2786550 | 87% | 911 | Overall | Steam | 2026-11-30 |
@@ -150,6 +157,7 @@ This file records the **exact all-time Steam review totals** behind the `Percent
 | Early Access | Gray Zone Warfare | 2479810 | 74% | 48,715 | English | Steam | 2026-11-30 |
 | Early Access | System Arrival | 5019800 | 74% | 138 | Overall | Steam | 2026-11-30 |
 | Early Access | Deep Rock Galactic: Rogue Core | 2605790 | 73% | 8,976 | English | Steam | 2026-11-30 |
+| Early Access | Arctic Drive | 4009490 | 72% | 186 | Overall | Steam | 2026-11-30 |
 | Early Access | ATMOSFAR | 1798230 | 70% | 762 | Overall | Steam | 2026-11-30 |
 | Early Access | Echoes of Elysium | 2644050 | 61% | 518 | Overall | Steam | 2026-11-30 |
 

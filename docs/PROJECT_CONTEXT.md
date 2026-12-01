@@ -2,6 +2,34 @@
 
 This file holds **working context for future chats**, separate from the reader-facing [game list](../games/README.md). The root [README](../README.md#chatgpt-instructions) contains the authoritative collaboration rules; re-read it before repo work.
 
+## Find new games — approved additions, November 30, 2026
+
+- **Owner decision:** Add original discovery shortlist numbers 1, 5, 6, 8–18 (14 games). Ignore 2, 3, 4, 7: [The Survivalists](https://store.steampowered.com/app/897450/), [Crime Boss: Rockay City](https://store.steampowered.com/app/2933080/), [Strange Brigade](https://store.steampowered.com/app/312670/), [Borderlands 4](https://store.steampowered.com/app/1285190/). Treat those four as explicitly declined discovery suggestions; do not automatically re-suggest or add them unless the owner reverses the decision. No reasons supplied. Total declined discoveries now 26, distinct from the 10 owner-removed titles.
+- **Current counts:** 101 Possible Games + 46 Early Access + 37 Coming Soon = 184 candidates; 24 Played unchanged; 208 total. Review and popularity snapshots each cover 147 active games. Existing 139 review-bearing observations and existing release fields are unchanged; only new titles were checked. This is an approved discovery addition, not another full `Update games` run.
+- **Source and packaging:** Latest GitHub tree blob SHAs matched all eight files in the previous November 30 ZIP. Owner explicitly requested a complete ZIP; no GitHub or connected service writes. No queued additions remain. Existing tables retain their approved sort and Played remains byte-for-byte unchanged. Co-Optimus returned HTTP 403 during discovery; Steam and developer sources were used instead.
+- **New metrics:** Steam all-time English review summary for Mycopunk, Escape the Backrooms, Zombie Army 4 and Tinkerlands; Overall for the other four. Steam Charts exact app-specific averages available for four; four new EA games lack usable averages and are marked `n/a`, not zero stars. Checks performed November 30 Pacific time; individual source timestamps may lag. No extrapolation from peaks or current players.
+
+### Approved additions and source provenance
+
+| Section | Game | App ID | Review | Avg. players / stars | Release timing and caveats |
+| :--- | :--- | ---: | :--- | :--- | :--- |
+| Possible Games | [Mycopunk](https://store.steampowered.com/app/3247750/) | 3247750 | 91% / 3,972 English | 798.23 / ★☆☆ | Full release Oct 20, 2026; up to four online players. |
+| Possible Games | [Escape the Backrooms](https://store.steampowered.com/app/1943950/) | 1943950 | 88% / 47,692 English | 3814.75 / ★★☆ | Full release Oct 23, 2025; 1–4 online players. |
+| Possible Games | [Zombie Army 4: Dead War](https://store.steampowered.com/app/694280/) | 694280 | 86% / 3,254 English | 253.65 / ★☆☆ | Steam full release Feb 18, 2021; 1–4 player campaign. Steam Charts timestamp Nov 19, 2026 (11 days old; within 30-day limit). |
+| Early Access | [Tinkerlands](https://store.steampowered.com/app/2617700/) | 2617700 | 88% / 806 English | 69.73 / ☆☆☆ | EA Start May 23, 2025; Est. End Q2 2027. Developer Q1–Q2 2027 plan supersedes expired one-year store estimate; upper endpoint Q2. https://steamcommunity.com/app/2617700/announcements/ ; up to four online players. Steam Charts timestamp Nov 28. |
+| Early Access | [Arctic Drive](https://store.steampowered.com/app/4009490/) | 4009490 | 72% / 186 Overall | n/a / n/a | EA Start Nov 25, 2026; Est. End 2027. Developer expects a bit under one year; derived broad 2027 forecast, not a confirmed date. 1–4 online players. |
+| Early Access | [GRAVHOUNDS](https://store.steampowered.com/app/2440760/) | 2440760 | 90% / 602 Overall | n/a / n/a | EA Start Nov 2, 2026; Est. End May 2027. Developer expects roughly six months, potentially longer; May 2027 is a derived approximate target, not a ceiling or guaranteed date. Up to four online players. |
+| Early Access | [Malignus](https://store.steampowered.com/app/4672030/) | 4672030 | 91% / 142 Overall | n/a / n/a | EA Start Nov 18, 2026; Est. End Nov 2027. Developer aims for approximately one year; derived Nov 2027. 2–4 player co-op plus solo; Steam listing indexed/crawled Nov 29 and may lag. |
+| Early Access | [Fearwoods](https://store.steampowered.com/app/3296990/) | 3296990 | 100% / 18 Overall | n/a / n/a | EA Start Nov 30, 2026; Est. End Aug 2027. Developer plans six to nine months; derived upper endpoint Aug 2027. Up to four players advertised; launch-day 18-review score may fluctuate sharply. |
+| Coming Soon | [Blind Descent](https://store.steampowered.com/app/1209970/) | 1209970 | not released | not applicable | When: EA Dec 2, 2026. Steam confirms EA first launch; up to four. |
+| Coming Soon | [A Game About Digging A Hole Together](https://store.steampowered.com/app/4018610/) | 4018610 | not released | not applicable | When: Dec 4, 2026. Steam lists 1–4 players and crossplay; no EA first-launch indication. |
+| Coming Soon | [Railborn](https://store.steampowered.com/app/2340970/) | 2340970 | not released | not applicable | When: EA Summer 2027. Developer Update 015 states summer 2027 EA; Steam store shows broader 2027. https://steamcommunity.com/app/2340970/allnews/ ; 1–4 players. |
+| Coming Soon | [Mayhem À La Carte](https://store.steampowered.com/app/4631740/) | 4631740 | not released | not applicable | When: EA 2027. Steam confirms EA-first plan; developer recommends groups of 2–4. |
+| Coming Soon | [LIVING HELL](https://store.steampowered.com/app/3078760/) | 3078760 | not released | not applicable | When: 2027. Steam lists 2027 and online co-op; no EA launch indicated. Up to four advertised in discovery. |
+| Coming Soon | [Trainfort](https://store.steampowered.com/app/2593980/) | 2593980 | not released | not applicable | When: n/a. Steam lists TBA and online co-op; no usable launch target. Up to four advertised in discovery. |
+
+All release targets are subject to change. Primary sources are the linked Steam listings and developer announcements above. Pending updates: none.
+
 ## Update games — November 30, 2026
 
 - **Baseline / owner control:** Read-only GitHub manifest verified against all eight files in the owner-supplied `vaultnap-main.zip` (all Git blob hashes match). Direct network access from the file-building environment was unavailable; owner archive resolved the repository transfer blocker. Steam and Steam Charts were checked via web sources. No GitHub or connected service mutations. This complete ZIP is prepared for manual owner review and application.

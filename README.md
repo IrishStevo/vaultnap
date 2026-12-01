@@ -10,7 +10,7 @@ Continue my VaultNap co-op games project using https://github.com/IrishStevo/vau
 
 ## Pending updates
 
-None pending after the **November 30, 2026 Update games** package, which includes the owner-reaffirmed golden rules. The owner must review, extract, commit and push the ZIP manually; GitHub has not been modified by the assistant. Add individually approved future changes here for the next `Update games` or explicitly requested ZIP. See [current handoff](docs/PROJECT_CONTEXT.md#update-games--november-30-2026).
+None pending after the **November 30, 2026 Find new games** approval (14 accepted additions and four ignored titles). The complete ZIP is prepared for manual owner review and application. The previous November 30 Update games refresh and golden rules remain intact. Add individually approved future changes here for the next `Update games` or explicitly requested ZIP. See [current handoff](docs/PROJECT_CONTEXT.md#find-new-games--approved-additions-november-30-2026).
 
 A place to keep track of games that three friends might play together on **Windows 11 gaming PCs**. We mostly use Steam, but other PC storefronts are fine when a game isn't available there.
 

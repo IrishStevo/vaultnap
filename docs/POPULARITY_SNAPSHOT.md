@@ -18,7 +18,7 @@ This is a dated, **independent of reviews** companion to the `Popularity` column
 
 ## Active popularity measurements — retrieved November 30, 2026
 
-**Coverage:** 98 Possible Games + 41 Early Access = **139 entries**. Ratings: **☆☆☆** 26, **★☆☆** 44, **★★☆** 54, **★★★** 9, **n/a** 6. Each `Checked` date refers to retrieval of the source page; some Steam Charts pages were crawled earlier and may lag live statistics. In particular, Totally Safe Moon Project retains a source observation from November 8 (within 30 days); Aragami 2, Swords 'n Magic and Stuff, and CURE were indexed about three weeks earlier.
+**Coverage:** 101 Possible Games + 46 Early Access = **147 entries**. Ratings: **☆☆☆** 27, **★☆☆** 46, **★★☆** 55, **★★★** 9, **n/a** 10. Each `Checked` date refers to retrieval of the source page; some Steam Charts pages were crawled earlier and may lag live statistics. In particular, Totally Safe Moon Project retains a source observation from November 8 (within 30 days); Aragami 2, Swords 'n Magic and Stuff, and CURE were indexed about three weeks earlier. Newly added Zombie Army 4 has a November 19 source timestamp, and Tinkerlands has a November 28 source timestamp; both remain within the 30-day freshness limit.
 
 | Section | Game | Steam app | Avg. players, last 30 days | Popularity | Steam Charts source | Checked |
 | :--- | :--- | ---: | ---: | :---: | :--- | :--- |
@@ -50,6 +50,7 @@ This is a dated, **independent of reviews** companion to the `Popularity` column
 | Possible Games | PowerWash Simulator 2 | 2968420 | 980.75 | ★☆☆ | [Steam Charts](https://steamcharts.com/app/2968420) | 2026-11-30 |
 | Possible Games | Escape Simulator 2 | 2879840 | 544.74 | ★☆☆ | [Steam Charts](https://steamcharts.com/app/2879840) | 2026-11-30 |
 | Possible Games | Astroneer | 361420 | 1046.38 | ★★☆ | [Steam Charts](https://steamcharts.com/app/361420) | 2026-11-30 |
+| Possible Games | Mycopunk | 3247750 | 798.23 | ★☆☆ | [Steam Charts](https://steamcharts.com/app/3247750) | 2026-11-30 |
 | Possible Games | Unrailed 2: Back on Track | 2211170 | 84.13 | ☆☆☆ | [Steam Charts](https://steamcharts.com/app/2211170) | 2026-11-30 |
 | Possible Games | V Rising | 1604030 | 3021.68 | ★★☆ | [Steam Charts](https://steamcharts.com/app/1604030) | 2026-11-30 |
 | Possible Games | Scrap Mechanic | 387990 | 1550.69 | ★★☆ | [Steam Charts](https://steamcharts.com/app/387990) | 2026-11-30 |
@@ -64,6 +65,7 @@ This is a dated, **independent of reviews** companion to the `Popularity` column
 | Possible Games | Pulsar: Lost Colony | 252870 | 9.46 | ☆☆☆ | [Steam Charts](https://steamcharts.com/app/252870) | 2026-11-30 |
 | Possible Games | Sons Of The Forest | 1326470 | 9137.72 | ★★☆ | [Steam Charts](https://steamcharts.com/app/1326470) | 2026-11-30 |
 | Possible Games | Starbound | 211820 | 638.80 | ★☆☆ | [Steam Charts](https://steamcharts.com/app/211820) | 2026-11-30 |
+| Possible Games | Escape the Backrooms | 1943950 | 3814.75 | ★★☆ | [Steam Charts](https://steamcharts.com/app/1943950) | 2026-11-30 |
 | Possible Games | GTFO | 493520 | 516.05 | ★☆☆ | [Steam Charts](https://steamcharts.com/app/493520) | 2026-11-30 |
 | Possible Games | Guild Wars 2 | 1284210 | 3134.33 | ★★☆ | [Steam Charts](https://steamcharts.com/app/1284210) | 2026-11-30 |
 | Possible Games | For The King | 527230 | 891.15 | ★☆☆ | [Steam Charts](https://steamcharts.com/app/527230) | 2026-11-30 |
@@ -74,6 +76,7 @@ This is a dated, **independent of reviews** companion to the `Popularity` column
 | Possible Games | Ale & Tale Tavern | 2683150 | 177.95 | ★☆☆ | [Steam Charts](https://steamcharts.com/app/2683150) | 2026-11-30 |
 | Possible Games | Abyssus | 1721110 | 107.62 | ★☆☆ | [Steam Charts](https://steamcharts.com/app/1721110) | 2026-11-30 |
 | Possible Games | House Flipper 2 | 1190970 | 2287.81 | ★★☆ | [Steam Charts](https://steamcharts.com/app/1190970) | 2026-11-30 |
+| Possible Games | Zombie Army 4: Dead War | 694280 | 253.65 | ★☆☆ | [Steam Charts](https://steamcharts.com/app/694280) | 2026-11-30 |
 | Possible Games | Green Hell | 815370 | 3881.98 | ★★☆ | [Steam Charts](https://steamcharts.com/app/815370) | 2026-11-30 |
 | Possible Games | State of Decay 2 | 495420 | 1120.70 | ★★☆ | [Steam Charts](https://steamcharts.com/app/495420) | 2026-11-30 |
 | Possible Games | Ravenswatch | 2071280 | 989.32 | ★☆☆ | [Steam Charts](https://steamcharts.com/app/2071280) | 2026-11-30 |
@@ -120,6 +123,7 @@ This is a dated, **independent of reviews** companion to the `Popularity` column
 | Possible Games | Gears of War: E-Day | 3010850 | 2764.82 | ★★☆ | [Steam Charts](https://steamcharts.com/app/3010850) | 2026-11-30 |
 | Possible Games | Call of Duty: Modern Warfare 4 | 4435490 | n/a | n/a | [Steam Charts](https://steamcharts.com/app/4435490) | 2026-11-30 |
 | Possible Games | Battlefield 6 | 2807960 | 25388.82 | ★★★ | [Steam Charts](https://steamcharts.com/app/2807960) | 2026-11-30 |
+| Early Access | Fearwoods | 3296990 | n/a | n/a | [Steam Charts](https://steamcharts.com/app/3296990) | 2026-11-30 |
 | Early Access | R.E.P.O. | 3241660 | 28664.46 | ★★★ | [Steam Charts](https://steamcharts.com/app/3241660) | 2026-11-30 |
 | Early Access | Far Far West | 3124540 | 1725.12 | ★★☆ | [Steam Charts](https://steamcharts.com/app/3124540) | 2026-11-30 |
 | Early Access | Phasmophobia | 739630 | 8813.71 | ★★☆ | [Steam Charts](https://steamcharts.com/app/739630) | 2026-11-30 |
@@ -127,11 +131,14 @@ This is a dated, **independent of reviews** companion to the `Popularity` column
 | Early Access | Subnautica 2 | 1962700 | 2609.55 | ★★☆ | [Steam Charts](https://steamcharts.com/app/1962700) | 2026-11-30 |
 | Early Access | Windblown | 1911610 | 159.46 | ★☆☆ | [Steam Charts](https://steamcharts.com/app/1911610) | 2026-11-30 |
 | Early Access | Swords 'n Magic and Stuff | 810040 | 2.50 | ☆☆☆ | [Steam Charts](https://steamcharts.com/app/810040) | 2026-11-30 |
+| Early Access | Malignus | 4672030 | n/a | n/a | [Steam Charts](https://steamcharts.com/app/4672030) | 2026-11-30 |
 | Early Access | Undead Development 2 | 1587920 | n/a | n/a | [Steam Charts](https://steamcharts.com/app/1587920) | 2026-11-30 |
+| Early Access | GRAVHOUNDS | 2440760 | n/a | n/a | [Steam Charts](https://steamcharts.com/app/2440760) | 2026-11-30 |
 | Early Access | Vein | 1857950 | 772.64 | ★☆☆ | [Steam Charts](https://steamcharts.com/app/1857950) | 2026-11-30 |
 | Early Access | Windrose | 3041230 | 1668.05 | ★★☆ | [Steam Charts](https://steamcharts.com/app/3041230) | 2026-11-30 |
 | Early Access | Roadside Research | 3643170 | 177.20 | ★☆☆ | [Steam Charts](https://steamcharts.com/app/3643170) | 2026-11-30 |
 | Early Access | Romestead | 1805320 | 285.07 | ★☆☆ | [Steam Charts](https://steamcharts.com/app/1805320) | 2026-11-30 |
+| Early Access | Tinkerlands | 2617700 | 69.73 | ☆☆☆ | [Steam Charts](https://steamcharts.com/app/2617700) | 2026-11-30 |
 | Early Access | Grounded 2 | 2661300 | 3216.15 | ★★☆ | [Steam Charts](https://steamcharts.com/app/2661300) | 2026-11-30 |
 | Early Access | Jump Space | 1757300 | 320.18 | ★☆☆ | [Steam Charts](https://steamcharts.com/app/1757300) | 2026-11-30 |
 | Early Access | Cure - A Hospital Simulator | 2786550 | 87.59 | ☆☆☆ | [Steam Charts](https://steamcharts.com/app/2786550) | 2026-11-30 |
@@ -159,6 +166,7 @@ This is a dated, **independent of reviews** companion to the `Popularity` column
 | Early Access | Gray Zone Warfare | 2479810 | 7631.50 | ★★☆ | [Steam Charts](https://steamcharts.com/app/2479810) | 2026-11-30 |
 | Early Access | System Arrival | 5019800 | n/a | n/a | [Steam Charts](https://steamcharts.com/app/5019800) | 2026-11-30 |
 | Early Access | Deep Rock Galactic: Rogue Core | 2605790 | 2083.68 | ★★☆ | [Steam Charts](https://steamcharts.com/app/2605790) | 2026-11-30 |
+| Early Access | Arctic Drive | 4009490 | n/a | n/a | [Steam Charts](https://steamcharts.com/app/4009490) | 2026-11-30 |
 | Early Access | ATMOSFAR | 1798230 | 421.08 | ★☆☆ | [Steam Charts](https://steamcharts.com/app/1798230) | 2026-11-30 |
 | Early Access | Echoes of Elysium | 2644050 | 3.87 | ☆☆☆ | [Steam Charts](https://steamcharts.com/app/2644050) | 2026-11-30 |
 
@@ -174,6 +182,10 @@ These games have no verified game-specific 30-day average for the **November 30,
 | Permafrost | App-specific Steam Charts 30-day average inaccessible; no reliable replacement found. |
 | Afterblast | App-specific Steam Charts 30-day average inaccessible; no reliable replacement found. Previous observation: 3.36 (2026-11-08), not treated as current. |
 | System Arrival | App-specific Steam Charts 30-day average inaccessible; no reliable replacement found. |
+| Arctic Drive | App-specific Steam Charts 30-day average inaccessible; no reliable replacement found. |
+| GRAVHOUNDS | App-specific Steam Charts 30-day average inaccessible; no reliable replacement found. |
+| Malignus | App-specific Steam Charts 30-day average inaccessible; no reliable replacement found. |
+| Fearwoods | App-specific Steam Charts 30-day average inaccessible; no reliable replacement found. |
 
 ## Historical popularity — owner-removed games
 

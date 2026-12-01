@@ -42,6 +42,7 @@ Games currently considered ready for us to play.
 | [PowerWash Simulator 2](https://store.steampowered.com/app/2968420/) | Cooperative pressure-washing job simulation | 92% | 7.7k | ★☆☆ |
 | [Escape Simulator 2](https://store.steampowered.com/app/2879840/) | Cooperative escape-room puzzle solving | 92% | 2.1k | ★☆☆ |
 | [Astroneer](https://store.steampowered.com/app/361420/ASTRONEER/) | Planetary exploration and base building | 91% | 54.3k | ★★☆ |
+| [Mycopunk](https://store.steampowered.com/app/3247750/) | Alien infestation FPS with upgrades | 91% | 4.0k | ★☆☆ |
 | [Unrailed 2: Back on Track](https://store.steampowered.com/app/2211170/) | Procedural railway-building survival runs | 91% | 882 | ☆☆☆ |
 | [V Rising](https://store.steampowered.com/app/1604030/V_Rising/) | Vampire survival crafter | 90% | 55.4k | ★★☆ |
 | [Scrap Mechanic](https://store.steampowered.com/app/387990/) | Physics-based machinery and survival crafting | 90% | 48.6k | ★★☆ |
@@ -56,6 +57,7 @@ Games currently considered ready for us to play.
 | [Pulsar: Lost Colony](https://store.steampowered.com/app/252870/PULSAR_Lost_Colony/) | Co-op spaceship crew simulation | 89% | 3.7k | ☆☆☆ |
 | [Sons Of The Forest](https://store.steampowered.com/app/1326470/Sons_Of_The_Forest/) | Horror survival crafter | 88% | 119.9k | ★★☆ |
 | [Starbound](https://store.steampowered.com/app/211820/Starbound/) | Space exploration sandbox crafting | 88% | 51.9k | ★☆☆ |
+| [Escape the Backrooms](https://store.steampowered.com/app/1943950/) | Paranormal exploration and escape puzzles | 88% | 47.7k | ★★☆ |
 | [GTFO](https://store.steampowered.com/app/493520/GTFO/) | Hardcore tactical horror shooter | 88% | 25.9k | ★☆☆ |
 | [Guild Wars 2](https://store.steampowered.com/app/1284210/Guild_Wars_2/) | Fantasy MMORPG | 88% | 19.5k | ★★☆ |
 | [For The King](https://store.steampowered.com/app/527230/For_The_King/) | Turn-based strategy RPG | 88% | 11.7k | ★☆☆ |
@@ -66,6 +68,7 @@ Games currently considered ready for us to play.
 | [Ale & Tale Tavern](https://store.steampowered.com/app/2683150/Ale__Tale_Tavern/) | Fantasy tavern management and adventure | 87% | 4.2k | ★☆☆ |
 | [Abyssus](https://store.steampowered.com/app/1721110/) | Underwater roguelite FPS expeditions | 87% | 3.7k | ★☆☆ |
 | [House Flipper 2](https://store.steampowered.com/app/1190970/House_Flipper_2/) | House refurbishment simulator | 86% | 9.9k | ★★☆ |
+| [Zombie Army 4: Dead War](https://store.steampowered.com/app/694280/) | Zombie-hunting third-person shooter | 86% | 3.3k | ★☆☆ |
 | [Green Hell](https://store.steampowered.com/app/815370/Green_Hell/) | Jungle survival crafter | 85% | 27.8k | ★★☆ |
 | [State of Decay 2](https://store.steampowered.com/app/495420/State_of_Decay_2_Juggernaut_Edition/) | Open world zombie survival | 85% | 22.4k | ★★☆ |
 | [Ravenswatch](https://store.steampowered.com/app/2071280/Ravenswatch/) | Fantasy co-op action roguelike | 85% | 8.7k | ★☆☆ |
@@ -123,6 +126,7 @@ Games in Early Access that may need more development before we play.
 
 | Game | Quick Description | Percent | Count | Popularity | Start | Est. End |
 | :--- | :--- | ---: | ---: | :---: | :--- | :--- |
+| [Fearwoods](https://store.steampowered.com/app/3296990/) | Haunted forest survival horror | 100% | 18 | n/a | Nov 30, 2026 | Aug 2027 |
 | [R.E.P.O.](https://store.steampowered.com/app/3241660/REPO/) | Physics-based co-op horror scavenging | 96% | 143.9k | ★★★ | Feb 26, 2025 | n/a |
 | [Far Far West](https://store.steampowered.com/app/3124540/Far_Far_West/) | Supernatural Western bounty-hunting shooter | 96% | 23.6k | ★★☆ | Apr 28, 2026 | Apr 2027 |
 | [Phasmophobia](https://store.steampowered.com/app/739630/) | Cooperative paranormal investigation horror | 94% | 361.8k | ★★☆ | Sep 18, 2020 | H2 2027 |
@@ -130,11 +134,14 @@ Games in Early Access that may need more development before we play.
 | [Subnautica 2](https://store.steampowered.com/app/1962700/Subnautica_2/) | Underwater survival crafter | 93% | 78.9k | ★★☆ | May 14, 2026 | 2029 |
 | [Windblown](https://store.steampowered.com/app/1911610/Windblown/) | Fast-paced co-op action roguelite | 92% | 5.0k | ★☆☆ | Oct 24, 2024 | 2026 |
 | [Swords 'n Magic and Stuff](https://store.steampowered.com/app/810040/Swords_n_Magic_and_Stuff/) | Cozy fantasy sandbox RPG | 92% | 890 | ☆☆☆ | Sep 8, 2020 | n/a |
+| [Malignus](https://store.steampowered.com/app/4672030/) | Dungeon construction and colony management | 91% | 142 | n/a | Nov 18, 2026 | Nov 2027 |
 | [Undead Development 2](https://store.steampowered.com/app/1587920/) | Physics-based zombie barricade defense | 91% | 23 | n/a | Nov 6, 2026 | May 2028 |
+| [GRAVHOUNDS](https://store.steampowered.com/app/2440760/) | Alien resource extraction and base defense | 90% | 602 | n/a | Nov 2, 2026 | May 2027 |
 | [Vein](https://store.steampowered.com/app/1857950/VEIN/) | Zombie survival crafter | 89% | 9.0k | ★☆☆ | Oct 24, 2025 | 2030 |
 | [Windrose](https://store.steampowered.com/app/3041230/Windrose/) | Pirate exploration and survival crafting | 88% | 29.9k | ★★☆ | Apr 14, 2026 | Late 2028 |
 | [Roadside Research](https://store.steampowered.com/app/3643170/) | Undercover alien gas-station management | 88% | 2.6k | ★☆☆ | Feb 12, 2026 | Early 2027 |
 | [Romestead](https://store.steampowered.com/app/1805320/Romestead/) | Roman settlement survival against zombies | 88% | 1.5k | ★☆☆ | May 25, 2026 | 2028 |
+| [Tinkerlands](https://store.steampowered.com/app/2617700/) | Island settlement building and exploration | 88% | 806 | ☆☆☆ | May 23, 2025 | Q2 2027 |
 | [Grounded 2](https://store.steampowered.com/app/2661300/Grounded_2/) | Miniature backyard survival crafting | 87% | 13.8k | ★★☆ | Jul 29, 2025 | n/a |
 | [Jump Space](https://store.steampowered.com/app/1757300/) | Co-op spaceship missions and exploration | 87% | 8.6k | ★☆☆ | Sep 19, 2025 | 2027 |
 | [Cure - A Hospital Simulator](https://store.steampowered.com/app/2786550/CURE__A_Hospital_Simulator/) | Apocalyptic emergency-room management | 87% | 911 | ☆☆☆ | Nov 20, 2025 | Late 2027 |
@@ -162,6 +169,7 @@ Games in Early Access that may need more development before we play.
 | [Gray Zone Warfare](https://store.steampowered.com/app/2479810/Gray_Zone_Warfare/) | PvE extraction shooter | 74% | 48.7k | ★★☆ | Apr 30, 2024 | n/a |
 | [System Arrival](https://store.steampowered.com/app/5019800/) | Zombie scavenging and bunker management | 74% | 138 | n/a | Nov 10, 2026 | Feb 18, 2027 |
 | [Deep Rock Galactic: Rogue Core](https://store.steampowered.com/app/2605790/) | Roguelite underground co-op shooter | 73% | 9.0k | ★★☆ | May 20, 2026 | May 2028 |
+| [Arctic Drive](https://store.steampowered.com/app/4009490/) | Arctic vehicle-based survival and crafting | 72% | 186 | n/a | Nov 25, 2026 | 2027 |
 | [ATMOSFAR](https://store.steampowered.com/app/1798230/) | Flying-island survival and airship building | 70% | 762 | ★☆☆ | Oct 29, 2026 | n/a |
 | [Echoes of Elysium](https://store.steampowered.com/app/2644050/) | Airship-building survival RPG | 61% | 518 | ☆☆☆ | Jan 27, 2026 | May 2027 |
 
@@ -174,7 +182,9 @@ Games that have not yet been released, including into Early Access.
 | Game | Quick Description | When |
 | :--- | :--- | :--- |
 | [Hela: of Mice & Magic](https://store.steampowered.com/app/3161310/) | Magical mouse exploration and puzzles | Dec 1, 2026 |
+| [Blind Descent](https://store.steampowered.com/app/1209970/) | Underground Martian survival and exploration | EA Dec 2, 2026 |
 | [Dumpster Gang](https://store.steampowered.com/app/2870790/) | Raccoon heists and physics chaos | Dec 3, 2026 |
+| [A Game About Digging A Hole Together](https://store.steampowered.com/app/4018610/) | Excavation and equipment upgrades | Dec 4, 2026 |
 | [TROLLHEIM: GNOMES](https://store.steampowered.com/app/4139890/) | Nordic miniature wilderness survival crafting | EA Dec 7, 2026 |
 | [GONE DIGGING](https://store.steampowered.com/app/4247230/) | Horror mining and resource scavenging | Dec 14, 2026 |
 | [DUSTBLOOM](https://store.steampowered.com/app/5157580/) | Desert terraforming and base defense | EA Dec 29, 2026 |
@@ -185,6 +195,7 @@ Games that have not yet been released, including into Early Access.
 | [We Are So Cooked](https://store.steampowered.com/app/4258290/) | Chaotic body-transport stealth puzzles | Q1 2027 |
 | [Turok: Origins](https://store.steampowered.com/app/1967610/) | Dinosaur-hunting cooperative action shooter | Spring 2027 |
 | [Chrono Odyssey](https://store.steampowered.com/app/2873440/) | Time-bending open-world action MMORPG | Q2 2027 |
+| [Railborn](https://store.steampowered.com/app/2340970/) | Mobile train-base survival and crafting | EA Summer 2027 |
 | [Canyons](https://store.steampowered.com/app/2708860/) | Crawler-based post-apocalyptic co-op shooter | Nov 2027 |
 | [Frostrail](https://store.steampowered.com/app/3517740/) | Armored-train survival and scavenging | EA 2027 |
 | [BLACKFROST: The Long Dark 2](https://store.steampowered.com/app/1586260/) | Post-apocalyptic wilderness survival sandbox | EA 2027 |
@@ -193,6 +204,8 @@ Games that have not yet been released, including into Early Access.
 | [Voidwood](https://store.steampowered.com/app/3694420/) | Voice-sensitive cursed forest survival | 2027 |
 | [Rooted](https://store.steampowered.com/app/1940080/) | Post-apocalyptic salvaging and survival | EA 2027 |
 | [One More Depth](https://store.steampowered.com/app/3636600/) | Class-based roguelite dungeon combat | EA 2027 |
+| [Mayhem À La Carte](https://store.steampowered.com/app/4631740/) | Chaotic cooking and kitchen defense | EA 2027 |
+| [LIVING HELL](https://store.steampowered.com/app/3078760/) | Mutant survival and subway scavenging | 2027 |
 | [4:LOOP](https://store.steampowered.com/app/3355360/) | Alien-invasion roguelite squad shooter | n/a |
 | [ARK 2](https://store.steampowered.com/app/2050420/) | Dinosaur survival and open-world adventure | n/a |
 | [Blight: Survival](https://store.steampowered.com/app/1774880/) | Medieval cooperative action horror | n/a |
@@ -203,6 +216,7 @@ Games that have not yet been released, including into Early Access.
 | [Light No Fire](https://store.steampowered.com/app/2719590/Light_No_Fire/) | Planet-scale fantasy survival exploration | n/a |
 | [Streets of Rogue 2](https://store.steampowered.com/app/2165810/) | Open-world sandbox action roguelite | n/a |
 | [The CUBE](https://store.steampowered.com/app/3230430/) | Sci-fi rotating-world MMO shooter | n/a |
+| [Trainfort](https://store.steampowered.com/app/2593980/) | Dwarven mobile-base survival crafting | n/a |
 | [Under a Rock](https://store.steampowered.com/app/1667040/) | Prehistoric island survival crafting | n/a |
 
 ---
