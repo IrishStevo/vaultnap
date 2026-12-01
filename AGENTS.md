@@ -1,5 +1,7 @@
 # Repository assistant guidance
 
+The owner reaffirmed the golden rules on November 30, 2026 for all repository-backed documentation, scripts and code projects. Keep the root continuation prompt brief and point it at the authoritative repository documents. VaultNap’s `Update games` command is an explicit standing authorization to package each run; other small changes wait for an explicit ZIP request.
+
 Follow the current [ChatGPT Instructions](README.md#chatgpt-instructions) in the repository's root README, then review [project context](docs/PROJECT_CONTEXT.md) and the [game list](games/README.md).
 
 **Read-only GitHub policy:** Do not make repository mutations. Queue small documentation and ad hoc changes without automatically packaging; **every `Update games` command automatically delivers a ZIP**, while other tasks require an explicit owner request for packaging. In every ZIP, include **every repository file**, changed or unchanged, with original repository-relative paths, plus a suggested commit message. The owner merges/extracts the ZIP into the existing repository root, reviews, commits and pushes manually.

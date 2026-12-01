@@ -2,6 +2,59 @@
 
 This file holds **working context for future chats**, separate from the reader-facing [game list](../games/README.md). The root [README](../README.md#chatgpt-instructions) contains the authoritative collaboration rules; re-read it before repo work.
 
+## Update games — November 30, 2026
+
+- **Baseline / owner control:** Read-only GitHub manifest verified against all eight files in the owner-supplied `vaultnap-main.zip` (all Git blob hashes match). Direct network access from the file-building environment was unavailable; owner archive resolved the repository transfer blocker. Steam and Steam Charts were checked via web sources. No GitHub or connected service mutations. This complete ZIP is prepared for manual owner review and application.
+- **Golden rules reaffirmed:** Apply across repo-backed projects; read-only, owner commits/pushes, complete ZIP with suggested commit message only when requested (standing `Update games` exception), short copyable root continuation prompt, current handoff, and stop for real technical blockers rather than long workarounds. Owner may supply fresh ZIP for transfer problems. Minor routine issues are not blockers. Root README and AGENTS updated; no pending approved game changes.
+- **Current counts:** 98 Possible Games + 41 Early Access + 31 Coming Soon = 170 candidates; 24 Played unchanged; 194 total. No new discovery, additions or exclusions. Both review and popularity snapshots have 139 active rows, with historical records preserved. Review tables sorted by Percent then exact Count; Coming Soon sorted by endpoint with unknowns alphabetized last.
+- **Reviews:** 138 refreshed (132 direct Steam and six indexed Steam); Gears of War: E-Day retains its older figures/date due to age gate and stale indexed data. Review snapshot details source scope and access. Unrailed 2, Outbound and Saleblazers now use English rather than Overall, so counts are not directly comparable. Steam excludes flagged off-topic reviews in some displayed summaries (e.g. Space Engineers, Starbound, Slay the Spire 2, Craftopia, Dying Light). Undead Development 2 now has a scored percentage. No recent-only counts substituted.
+- **Popularity:** 133 usable per-app Steam Charts 30-day means, six unavailable; no shared launcher or current/peak counts substituted. Some indexed sources lag, within 30 days. See snapshot for exact values and missing-data reasons.
+- **Section transfers:** [Stormforge](https://store.steampowered.com/app/2826790/) and [System Arrival](https://store.steampowered.com/app/5019800/) launched in EA November 10. Stormforge's Nov 2027 end is derived from an approximately one-year developer plan, not a firm date. System Arrival's Feb 18, 2027 end is a preliminary Steam 1.0 target. No other confirmed section transfers.
+- **EA timeline:** Checked Steam EA Q&A and current release information. No existing Start changes identified. Retain Six Days in Fallujah's late-2026 newer roadmap over older Q&A (https://store.steampowered.com/app/1548850/Six_Days_in_Fallujah/?created_account=1). Windblown's previous 2026 target is not yet expired; the current October final-EA-update and November news do not give a replacement date (https://steamcommunity.com/app/1911610/announcements/); watch for 1.0 or delay. ASKA's relative next-year wording does not establish a new end date; no upper bound. No Rest for the Wicked EA Q&A age-gated; prior Start and unknown End retained. Minimum-only and expired duration forecasts remain n/a. Existing derived periods retained at their approved precision.
+- **Coming Soon:** Current Steam release metadata checked; developer/publisher statements control over generic TBA, including Turok Spring 2027 (https://steamcommunity.com/app/1967610/allnews/) and State of Decay 3 2027 (https://www.stateofdecay.com/undead-labs-becomes-independent-studio/). Chrono Odyssey's November publisher release gives Q2 2027 despite Steam age gate. GONE DIGGING current listing no longer confirms EA, so prefix removed; not a claim that the developer explicitly announced cancellation of EA. Steam title for The CUBE is now Atomic Heart: The CUBE, existing approved catalog name preserved. Release dates remain targets. Current check is not a guarantee all external developer channels were exhaustive.
+
+### Timeline changes
+
+| Section | Game | Old | New | Evidence / reason |
+| :--- | :--- | :--- | :--- | :--- |
+| Early Access | [Roadside Research](https://store.steampowered.com/app/3643170/) | n/a | Early 2027 | Developer November Goopletter says early next year; Autumn Update confirms 2027. https://steamcommunity.com/app/3643170/ |
+| Coming Soon | [Frostrail](https://store.steampowered.com/app/3517740/) | EA Q4 2026 | EA 2027 | Steam changed the window from Q4 2026 to 2027; initial EA remains confirmed. |
+| Coming Soon | [GONE DIGGING](https://store.steampowered.com/app/4247230/) | EA Q2 2027 | Dec 14, 2026 | Current Steam listing specifies December 14 and no longer has an Early Access section or genre. Previous EA-first plan is not confirmed on current listing. |
+| Coming Soon | [Chrono Odyssey](https://store.steampowered.com/app/2873440/) | n/a | Q2 2027 | Kakao Games/Chrono Studio November 2 press release; Steam remains age-gated/TBA in indexed results. https://www.gamespress.com/en-US/Chrono-Odyssey-Is-Back-Watch-an-Uncut-Chrono-Gate-Boss-Fight-With-More |
+| Coming Soon | [TROLLHEIM: GNOMES](https://store.steampowered.com/app/4139890/) | n/a | EA Dec 7, 2026 | Steam date and Coming Soon To Early Access section; publisher confirms EA. https://fireshinegames.co.uk/trollheim-gnomes-publishing-announcement/ |
+
+### Popularity band changes (existing entries only)
+
+| Game | Old stars | New stars | Old 30-day mean | New 30-day mean |
+| :--- | :---: | :---: | ---: | ---: |
+| [Risk of Rain 2](https://steamcharts.com/app/632360) | ★★★ | ★★☆ | 17586.45 | 7788.23 |
+| [How to Fish](https://steamcharts.com/app/4001890) | ★★★ | ★★☆ | 11631.90 | 5478.33 |
+| [Unrailed!](https://steamcharts.com/app/1016920) | ★☆☆ | ☆☆☆ | 148.33 | 99.89 |
+| [The Outlast Trials](https://steamcharts.com/app/1304930) | ★★★ | ★★☆ | 20026.71 | 8485.93 |
+| [PowerWash Simulator 2](https://steamcharts.com/app/2968420) | ★★☆ | ★☆☆ | 1170.83 | 980.75 |
+| [Pulsar: Lost Colony](https://steamcharts.com/app/252870) | n/a | ☆☆☆ | n/a | 9.46 |
+| [Sons Of The Forest](https://steamcharts.com/app/1326470) | ★★★ | ★★☆ | 10674.05 | 9137.72 |
+| [Unrailed 2: Back on Track](https://steamcharts.com/app/2211170) | ★☆☆ | ☆☆☆ | 118.74 | 84.13 |
+| [Ravenswatch](https://steamcharts.com/app/2071280) | ★★☆ | ★☆☆ | 1449.08 | 989.32 |
+| [RuneScape: Dragonwilds](https://steamcharts.com/app/1374490) | ★★★ | ★★☆ | 11635.37 | 5587.56 |
+| [Lightyear Frontier](https://steamcharts.com/app/1677110) | ★☆☆ | ★★☆ | 608.32 | 1669.06 |
+| [Construction Simulator](https://steamcharts.com/app/1273400) | ★★☆ | ★☆☆ | 1862.77 | 664.94 |
+| [Firefighting Simulator: Ignite](https://steamcharts.com/app/1669480) | ★☆☆ | ☆☆☆ | 114.10 | 88.22 |
+| [Outbound](https://steamcharts.com/app/2681030) | n/a | ☆☆☆ | n/a | 67.92 |
+| [RoadCraft](https://steamcharts.com/app/2104890) | ★☆☆ | ★★☆ | 891.75 | 1276.68 |
+| [Phasmophobia](https://steamcharts.com/app/739630) | ★★★ | ★★☆ | 10997.42 | 8813.71 |
+| [Swords 'n Magic and Stuff](https://steamcharts.com/app/810040) | n/a | ☆☆☆ | n/a | 2.50 |
+| [Vein](https://steamcharts.com/app/1857950) | ★★☆ | ★☆☆ | 1049.62 | 772.64 |
+| [Cure - A Hospital Simulator](https://steamcharts.com/app/2786550) | ★☆☆ | ☆☆☆ | 106.72 | 87.59 |
+| [Delverium](https://steamcharts.com/app/2710040) | n/a | ☆☆☆ | n/a | 24.05 |
+| [Good Heavens!](https://steamcharts.com/app/1617120) | n/a | ☆☆☆ | n/a | 5.74 |
+| [Aloft](https://steamcharts.com/app/1660080) | ★☆☆ | ☆☆☆ | 114.30 | 94.72 |
+| [Afterblast](https://steamcharts.com/app/1338490) | ☆☆☆ | n/a | 3.36 | n/a |
+| [Deep Rock Galactic: Rogue Core](https://steamcharts.com/app/2605790) | ★☆☆ | ★★☆ | 307.80 | 2083.68 |
+| [ATMOSFAR](https://steamcharts.com/app/1798230) | ★★☆ | ★☆☆ | 1050.65 | 421.08 |
+
+`n/a` transitions are changes in source availability, not evidence of population movement. New EA entries have no prior popularity comparison.
+
 ## Find new games — approved additions, November 8, 2026 (ZIP awaiting manual application)
 
 - **Owner explicitly selected 19 of the 25 discovery candidates to add**: seven to Possible Games, four to Early Access, eight to Coming Soon. Selected original shortlist numbers: **1, 2, 3, 6, 8, 9, 10, 11, 12, 13, 14, 15, 16, 19, 20, 21, 22, 24, 25**. No auto-discovery or unrelated review refresh was performed. All candidates were deduplicated against all four current tables and existing owner exclusions.
