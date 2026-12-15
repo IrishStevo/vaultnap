@@ -162,7 +162,7 @@ This file records the **exact all-time Steam review totals** behind the `Percent
 
 ## Historical snapshot — games intentionally removed
 
-The following games were intentionally removed from active candidate lists, including two owner-approved removals in the November 8, 2026 update. Most earlier exclusions date to the October 17, 2026 audit. Their scores are preserved solely for historical traceability. **Do not automatically re-add or recommend these games.** The owner's decisions and reasons are in [PROJECT_CONTEXT.md](PROJECT_CONTEXT.md#eight-games-removed-from-candidate-lists--october-17-2026) and the November 8, 2026 update at the top of that file.
+The following games were intentionally removed from active candidate lists, including two owner-approved removals in the November 8, 2026 update. Most earlier exclusions date to the October 17, 2026 audit. Their scores are preserved solely for historical traceability. **Do not automatically re-add or recommend these games.** The owner's decisions and reasons are in [PROJECT_STATE.md](PROJECT_STATE.md#eight-games-removed-from-candidate-lists--october-17-2026) and the November 8, 2026 update in that file.
 
 | Former section | Game | Steam App ID | Percent | Exact reviews | Scope | Access | Checked |
 | :--- | :--- | ---: | ---: | ---: | :--- | :--- | :--- |
