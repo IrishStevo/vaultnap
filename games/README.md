@@ -17,7 +17,6 @@ Games currently considered ready for us to play.
 | [Stardew Valley](https://store.steampowered.com/app/413150/Stardew_Valley/) | Casual farming RPG | 98% | 398.6k | ★★★ |
 | [BOMBANANA!](https://store.steampowered.com/app/4656000/) | Asymmetric three-monkey bomb-disposal puzzles | 97% | 2.4k | n/a |
 | [How to Fish](https://store.steampowered.com/app/4001890/How_to_Fish/) | Physics-based fishing and combat adventure | 96% | 35.4k | ★★☆ |
-| [Abiotic Factor](https://store.steampowered.com/app/427410/Abiotic_Factor/) | Sci-fi facility survival crafting | 96% | 30.1k | ★★☆ |
 | [PlateUp!](https://store.steampowered.com/app/1599600/PlateUp/) | Restaurant simulator | 96% | 12.8k | ★★☆ |
 | [over the hill](https://store.steampowered.com/app/2929250/over_the_hill/) | Cooperative off-road exploration adventure | 96% | 5.8k | ★★☆ |
 | [Trash Day](https://store.steampowered.com/app/3314580/Trash_Day/) | Physics-based raccoon scavenging adventure | 96% | 1.3k | ★☆☆ |
@@ -227,6 +226,7 @@ Games we have played together.
 
 | Game | Who | When |
 | :--- | :--- | :--- |
+| [Abiotic Factor](https://store.steampowered.com/app/427410/Abiotic_Factor/) | Errol | Dec 2026 |
 | [Palworld](https://store.steampowered.com/app/1623730/Palworld/) | Steve | Oct 2026 |
 | [Escape Simulator](https://store.steampowered.com/app/1435790/Escape_Simulator/) | Tony | Sep 2026 |
 | [Halo: Campaign Evolved](https://store.steampowered.com/app/2806050/Halo_Campaign_Evolved/) | Tony | Aug 2026 |

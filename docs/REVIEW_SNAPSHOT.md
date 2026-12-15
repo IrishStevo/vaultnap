@@ -2,12 +2,12 @@
 
 This file records the **exact all-time Steam review totals** behind the `Percent` and `Count` columns of [Possible Games and Early Access](../games/README.md). This is a **dated snapshot**, not a continuously updated feed.
 
-- **Active coverage:** 101 Possible Games + 46 Early Access = **147 games**, each represented once and ordered as in the catalog.
-- **Measurement dates:** 140 direct Steam all-time summaries and six indexed Steam all-time summaries retrieved on **November 30, 2026**; indexed pages may lag (Dying Light ~2 weeks, Borderlands 3 ~1 week, The Division 2 ~5 days, Call of Duty: Modern Warfare 4 ~1 week, Dune: Awakening same day, Ghost Recon Breakpoint ~1 week). Gears of War: E-Day retains its November 8 observation because current direct and reliable indexed figures were unavailable. See individual scope, access and date columns. Undead Development 2 now has a published percentage.
+- **Active coverage:** 100 Possible Games + 46 Early Access = **146 games**, each represented once and ordered as in the catalog.
+- **Measurement dates:** 139 direct Steam all-time summaries and six indexed Steam all-time summaries retrieved on **November 30, 2026**; indexed pages may lag (Dying Light ~2 weeks, Borderlands 3 ~1 week, The Division 2 ~5 days, Call of Duty: Modern Warfare 4 ~1 week, Dune: Awakening same day, Ghost Recon Breakpoint ~1 week). Gears of War: E-Day retains its November 8 observation because current direct and reliable indexed figures were unavailable. See individual scope, access and date columns. Undead Development 2 now has a published percentage.
 - **Review scope:** Prefer Steam's *all-time English-language* positive percentage and exact count; otherwise use all-time *Overall*. `Indexed Steam` indicates an indexed official Steam result was used because direct reading was unavailable or age-gated, and indexing may lag the observation date. No recent-30-day totals were substituted.
 - **Precision:** Exact count below 1,000, otherwise one decimal `k` with half-up rounding in `games/README.md`. Ranking always uses exact review counts as tiebreakers.
 - **Source:** Each record's primary source is `https://store.steampowered.com/app/<Steam App ID>/`; game-specific indexed Steam listings supplied age-gated reviews. Individual historical timestamps are preserved when current values are unavailable.
-- **Historical records:** Nine intentionally removed games are preserved in a separate excluded-games section; Palworld's October 2026 transfer to Played is preserved separately as historical transfer information, **not** an exclusion. Historical entries are not active candidate games.
+- **Historical records:** Nine intentionally removed games are preserved in a separate excluded-games section; Palworld's October 2026 and Abiotic Factor's December 2026 transfers to Played are preserved separately as historical transfer information, **not** an exclusion. Historical entries are not active candidate games.
 
 ## Active candidates — latest recorded review figures
 
@@ -16,7 +16,6 @@ This file records the **exact all-time Steam review totals** behind the `Percent
 | Possible Games | Stardew Valley | 413150 | 98% | 398,615 | English | Steam | 2026-11-30 |
 | Possible Games | BOMBANANA! | 4656000 | 97% | 2,436 | English | Steam | 2026-11-30 |
 | Possible Games | How to Fish | 4001890 | 96% | 35,390 | English | Steam | 2026-11-30 |
-| Possible Games | Abiotic Factor | 427410 | 96% | 30,112 | English | Steam | 2026-11-30 |
 | Possible Games | PlateUp! | 1599600 | 96% | 12,815 | English | Steam | 2026-11-30 |
 | Possible Games | over the hill | 2929250 | 96% | 5,808 | English | Steam | 2026-11-30 |
 | Possible Games | Trash Day | 3314580 | 96% | 1,279 | Overall | Steam | 2026-11-30 |
@@ -179,8 +178,9 @@ The following games were intentionally removed from active candidate lists, incl
 
 ## Historical snapshot — moved to Played (not excluded)
 
-**Palworld** was moved from Possible Games to Played at the owner's request, with `Who = Steve` and `When = Oct 2026`. The former review record is retained for historical continuity only. This is **not** an exclusion or rejection; do not automatically return it to Possible Games.
+**Palworld** (`Who = Steve`, `When = Oct 2026`) and **Abiotic Factor** (`Who = Errol`, `When = Dec 2026`) were moved from Possible Games to Played at the owner's request. Former review records are historical only, **not** exclusions or rejections; do not automatically return them to Possible Games.
 
 | Former section | Game | Steam App ID | Percent | Exact reviews | Scope | Access | Checked |
 | :--- | :--- | ---: | ---: | ---: | :--- | :--- | :--- |
 | Possible Games | Palworld | 1623730 | 95% | 184,376 | English | Steam | 2026-10-17 |
+| Possible Games | Abiotic Factor | 427410 | 96% | 30,112 | English | Steam | 2026-11-30 |

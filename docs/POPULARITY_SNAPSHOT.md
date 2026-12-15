@@ -18,14 +18,13 @@ This is a dated, **independent of reviews** companion to the `Popularity` column
 
 ## Active popularity measurements — retrieved November 30, 2026
 
-**Coverage:** 101 Possible Games + 46 Early Access = **147 entries**. Ratings: **☆☆☆** 27, **★☆☆** 46, **★★☆** 55, **★★★** 9, **n/a** 10. Each `Checked` date refers to retrieval of the source page; some Steam Charts pages were crawled earlier and may lag live statistics. In particular, Totally Safe Moon Project retains a source observation from November 8 (within 30 days); Aragami 2, Swords 'n Magic and Stuff, and CURE were indexed about three weeks earlier. Newly added Zombie Army 4 has a November 19 source timestamp, and Tinkerlands has a November 28 source timestamp; both remain within the 30-day freshness limit.
+**Coverage:** 100 Possible Games + 46 Early Access = **146 entries**. Ratings: **☆☆☆** 27, **★☆☆** 46, **★★☆** 54, **★★★** 9, **n/a** 10. Each `Checked` date refers to retrieval of the source page; some Steam Charts pages were crawled earlier and may lag live statistics. In particular, Totally Safe Moon Project retains a source observation from November 8 (within 30 days); Aragami 2, Swords 'n Magic and Stuff, and CURE were indexed about three weeks earlier. Newly added Zombie Army 4 has a November 19 source timestamp, and Tinkerlands has a November 28 source timestamp; both remain within the 30-day freshness limit.
 
 | Section | Game | Steam app | Avg. players, last 30 days | Popularity | Steam Charts source | Checked |
 | :--- | :--- | ---: | ---: | :---: | :--- | :--- |
 | Possible Games | Stardew Valley | 413150 | 47078.11 | ★★★ | [Steam Charts](https://steamcharts.com/app/413150) | 2026-11-30 |
 | Possible Games | BOMBANANA! | 4656000 | n/a | n/a | [Steam Charts](https://steamcharts.com/app/4656000) | 2026-11-30 |
 | Possible Games | How to Fish | 4001890 | 5478.33 | ★★☆ | [Steam Charts](https://steamcharts.com/app/4001890) | 2026-11-30 |
-| Possible Games | Abiotic Factor | 427410 | 2432.91 | ★★☆ | [Steam Charts](https://steamcharts.com/app/427410) | 2026-11-30 |
 | Possible Games | PlateUp! | 1599600 | 1425.53 | ★★☆ | [Steam Charts](https://steamcharts.com/app/1599600) | 2026-11-30 |
 | Possible Games | over the hill | 2929250 | 1349.78 | ★★☆ | [Steam Charts](https://steamcharts.com/app/2929250) | 2026-11-30 |
 | Possible Games | Trash Day | 3314580 | 284.25 | ★☆☆ | [Steam Charts](https://steamcharts.com/app/3314580) | 2026-11-30 |
@@ -195,5 +194,13 @@ These previous observations were retrieved October 26, 2026 and are shown **only
 | :--- | :--- | ---: | ---: | :---: | :--- | :--- |
 | Possible Games | Left 4 Dead 2 | 550 | 28265.09 | ★★★ | [Steam Charts](https://steamcharts.com/app/550) | 2026-10-26 |
 | Possible Games | Call of Duty | 1938090 | 54719.23 | ★★★ | [Steam Charts](https://steamcharts.com/app/1938090) | 2026-10-26 |
+
+## Historical popularity — moved to Played (not excluded)
+
+Abiotic Factor moved to Played in December 2026. Its previous observation is retained for historical traceability only, not current popularity or an exclusion.
+
+| Former section | Game | Steam app | Historical 30-day average | Historical stars | Source | Checked |
+| :--- | :--- | ---: | ---: | :---: | :--- | :--- |
+| Possible Games | Abiotic Factor | 427410 | 2432.91 | ★★☆ | [Steam Charts](https://steamcharts.com/app/427410) | 2026-11-30 |
 
 **Steam-only limitations:** A game’s real total active population can be larger when it is distributed on other stores or platforms, especially Ubisoft, Microsoft, Epic, Xbox/PlayStation, or standalone launchers. The relative activity stars compare observed Steam activity only. Values change over time. Avoid presenting them as a direct recommendation or proxy for co-op quality.
