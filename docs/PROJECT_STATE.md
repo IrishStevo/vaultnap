@@ -2,12 +2,12 @@
 
 This file holds **working context for future chats**, separate from the reader-facing [game list](../games/README.md). Follow the latest [AI Repo Framework](https://github.com/IrishStevo/ai-repo-framework) and the project-specific [README](../README.md#chatgpt-instructions) before repo work.
 
-## Current state — December 14, 2026
+## Current state — December 15, 2026
 
 - 100 Possible Games, 46 Early Access, 37 Coming Soon: 183 candidates; 25 Played; 208 total. Both active snapshots cover 146 games.
 - Latest full `Update games` refresh: November 30, 2026. Abiotic Factor moved to Played in the December 14 update, without a new metrics refresh.
-- Migration to the AI Repo Framework is documentation-only; game catalog, observations, exclusions, history and commands are retained. Baseline: VaultNap commit `30a4c48a7c0abe82814701893c9ce75eee40b911`; framework commit `96e8028879283380b3f97993c0648e9bd7119964` at migration (always retrieve the latest version for future work).
-- Earlier dated notes are historical, not current workflow instructions. The framework and current project instructions govern.
+- **AI Repo Framework migration — completed and verified.** The owner applied and pushed the documentation-only migration at VaultNap commit [`809aaedd64dc306c863a3a47580207db31b192c9`](https://github.com/IrishStevo/vaultnap/commit/809aaedd64dc306c863a3a47580207db31b192c9). The December 14, 2026 post-migration audit verified deployment; on December 15, GitHub `main` was rechecked at that commit and all eight files in the owner-supplied archive matched the remote Git blob fingerprints. The game catalog, observations, exclusions, history and commands were retained. Baseline: VaultNap commit `30a4c48a7c0abe82814701893c9ce75eee40b911`; framework commit `96e8028879283380b3f97993c0648e9bd7119964` at migration (always retrieve the latest version for future work).
+- Earlier dated notes are historical, not current workflow instructions or pending deployment checkpoints. The framework and current project instructions govern.
 
 ## Pending updates
 
@@ -15,7 +15,7 @@ None. Queue individually approved additions and Played transfers here for the ne
 
 ## Next steps
 
-Run `Update games` or `Find new games` when requested. The proposed framework migration awaits owner application and post-push verification. No game research or refresh was performed for this migration.
+Run `Update games` or `Find new games` when requested. The framework migration is complete and requires no further migration or deployment work. No game research or refresh was performed for the migration or the December 15 documentation correction.
 
 ## December 14, 2026 — Abiotic Factor
 
@@ -53,7 +53,7 @@ All release targets are subject to change. Primary sources are the linked Steam 
 
 ## Update games — November 30, 2026
 
-- **Baseline / owner control:** Read-only GitHub manifest verified against all eight files in the owner-supplied `vaultnap-main.zip` (all Git blob hashes match). Direct network access from the file-building environment was unavailable; owner archive resolved the repository transfer blocker. Steam and Steam Charts were checked via web sources. This complete ZIP is prepared for manual owner review and application.
+- **Baseline / owner control:** Read-only GitHub manifest verified against all eight files in the owner-supplied `vaultnap-main.zip` (all Git blob hashes match). Direct network access from the file-building environment was unavailable; owner archive resolved the repository transfer blocker. Steam and Steam Charts were checked via web sources. At the time, the complete ZIP was prepared for manual owner review and application; this is a historical packaging note, not pending work.
 - **Pending changes:** No pending approved game changes.
 - **Current counts:** 98 Possible Games + 41 Early Access + 31 Coming Soon = 170 candidates; 24 Played unchanged; 194 total. No new discovery, additions or exclusions. Both review and popularity snapshots have 139 active rows, with historical records preserved. Review tables sorted by Percent then exact Count; Coming Soon sorted by endpoint with unknowns alphabetized last.
 - **Reviews:** 138 refreshed (132 direct Steam and six indexed Steam); Gears of War: E-Day retains its older figures/date due to age gate and stale indexed data. Review snapshot details source scope and access. Unrailed 2, Outbound and Saleblazers now use English rather than Overall, so counts are not directly comparable. Steam excludes flagged off-topic reviews in some displayed summaries (e.g. Space Engineers, Starbound, Slay the Spire 2, Craftopia, Dying Light). Undead Development 2 now has a scored percentage. No recent-only counts substituted.
@@ -104,7 +104,7 @@ All release targets are subject to change. Primary sources are the linked Steam 
 
 `n/a` transitions are changes in source availability, not evidence of population movement. New EA entries have no prior popularity comparison.
 
-## Find new games — approved additions, November 8, 2026 (ZIP awaiting manual application)
+## Find new games — approved additions, November 8, 2026 (historical package)
 
 - **Owner explicitly selected 19 of the 25 discovery candidates to add**: seven to Possible Games, four to Early Access, eight to Coming Soon. Selected original shortlist numbers: **1, 2, 3, 6, 8, 9, 10, 11, 12, 13, 14, 15, 16, 19, 20, 21, 22, 24, 25**. No auto-discovery or unrelated review refresh was performed. All candidates were deduplicated against all four current tables and existing owner exclusions.
 - **Owner explicitly declined six other suggestions**: **OUTRIDERS** (4), **Vellum** (5), **Murky Divers** (7), **Wildsite** (17), **Expedition: Into Darkness** (18), and **My Time at Evershine** (23). Treat as intentionally declined; do not re-suggest or add automatically unless the owner changes their mind. The owner did not give suitability reasons; do not invent them. These join 16 prior declined discovery suggestions (now **22**) and the existing intentional removals.
@@ -140,7 +140,7 @@ All release targets are subject to change. Primary sources are the linked Steam 
 
 **Release-window sort:** `Spring 2027` is sorted at the end of May 2027 for ordering purposes only (not a guaranteed day), year-only targets at December 31, quarter-only at the quarter endpoint; `EA` prefixes do not affect sorting. All unknown dates remain `n/a` last. Turok: Origins developer source: [Saber/Steam story trailer release announcement](https://store.steampowered.com/news/posts/?enddate=1787686330&feed=steam_community_announcements). Trine 6 official date source: [Frozenbyte, August 24](https://trineseries.com/2026/08/24/trine-6-new-release-date-and-development-update/).
 
-## Update games — November 8, 2026 (complete; ZIP prepared for manual application)
+## Update games — November 8, 2026 (complete; historical package)
 
 - **Staging:** The owner uploaded `vaultnap-main.zip`; its eight Markdown files matched the latest GitHub blob SHAs. **Owner clarification on November 8:** `Update games` is explicit authorization to package every run. Smaller documentation and ad hoc changes are queued for a requested update. The unrelated Git configuration chat is excluded from project context.
 - **Owner-approved permanent removals:** Removed the generic **Call of Duty** app `1938090` from Possible Games **because Call of Duty: Modern Warfare 4 (`4435490`) was released**; retain Modern Warfare 4. Removed **Left 4 Dead 2** app `550` because the owner played it extensively in the past. These are intentional **do-not-recommend/do-not-readd exclusions** unless the owner expressly reverses them. These two removals join the eight preexisting owner-removed games (one previously removed Coming Soon game had no active review snapshot). Keep both in historical-only review/popularity records. Do **not** infer a month/year or move Left 4 Dead 2 to Played without a supplied date. Existing Played history is untouched.
@@ -149,7 +149,7 @@ All release targets are subject to change. Primary sources are the linked Steam 
 - **Refresh coverage:** **126 active review-bearing titles**: 91 Possible Games + 35 Early Access. Current all-time official Steam review data was retrievable for **121**; age-gated **State of Decay 2, Tom Clancy's The Division 2, Tom Clancy's Ghost Recon Breakpoint, Call of Duty: Modern Warfare 4, Battlefield 6** retain their prior per-game review counts, percent, check dates and access notes. Steam Charts 30-day mean was accessible for **120** active titles; **six** remain `n/a` with current per-title explanations and are *not* treated as zero-star games. Review percentages/counts sorted both review-bearing sections by Percent descending and **exact** count descending for ties; popularity does **not** affect sorting. Older historical snapshots remain separate and unchanged except that the two new exclusions were added to the historical-only set.
 - **Early Access timeline:** [Phasmophobia](https://www.kineticgames.co.uk/news/phasmophobia-2026-and-beyond) moved its planned 1.0 from `H2 2026` to **`H2 2027`**, confirmed by developer and November 2 community update. All other retained EA timeline fields remain as previously supported; no minimum EA duration is misrepresented as a release deadline. Lightyear Frontier is no longer in EA.
 - **Coming Soon changes:** [DUSTBLOOM](https://store.steampowered.com/app/5157580/) now shows **`EA Dec 29, 2026`** in both its Steam release header and planned Early Access section, superseding old `EA Nov 10, 2026` (intermediate indexed dates conflicted; current direct listing Nov 8 controls). [Witchbrook](https://www.witchbrook.com/release-date/) now shows **`Jan 28, 2027`**, an official Chucklefish announcement dated October 27. All other retained Coming Soon fields preserve prior official dates/windows; 25 Coming Soon entries are sorted soonest first, with unknown `n/a` alphabetical last. Watch for future changes rather than pretending developer forecasts are promises.
-- **Reconciled counts:** **91 Possible Games**, **35 Early Access**, **25 Coming Soon**, **24 Played** = **151 active candidates**, **175 total catalog rows**. Review and popularity snapshots each have 126 active records. `Played` remains byte-for-byte the same table. The above reflects a locally packaged, complete update **not yet committed to the repository**; the owner extracts and pushes manually.
+- **Reconciled counts:** **91 Possible Games**, **35 Early Access**, **25 Coming Soon**, **24 Played** = **151 active candidates**, **175 total catalog rows**. Review and popularity snapshots each have 126 active records. `Played` remains byte-for-byte the same table. At the time of packaging, this complete update had not yet been committed; this describes the historical packaging checkpoint, not a current pending deployment.
 
 ## Steam popularity stars — October 26, 2026
 
@@ -581,6 +581,8 @@ The owner explicitly requested removal of these **eight** games after a review o
 - All four source worksheets have now been imported; `Played` was added after the three candidate sections. Historical counts above describe the earlier three-section baseline.
 
 ## New-chat handoff and queued approvals — October 26, 2026
+
+These were the approvals queued at that historical checkpoint, subsequently applied as recorded in the October 26 applied-updates section above. They are not pending today.
 
 - **Approved but not applied:** Add `over the hill` (Steam app `2929250`) and `Trash Day` (`3314580`) to Possible Games on the next `Update games`, using fresh Steam all-time reviews, exact counts and correct ranking. Proposed Quick Descriptions: `Cooperative off-road exploration adventure` and `Physics-based raccoon scavenging adventure`. The owner explicitly approved both individual games without requesting ZIPs at the time.
 - **Approved but not applied:** Move `Palworld` (`1623730`) from Possible Games to Played, with **Who = Steve** and **When = Oct 2026**, preserving its Steam link, sorting Played newest first, moving its active review record to the historical-only snapshot, and refreshing review data for other active games as requested by `Update games`.
