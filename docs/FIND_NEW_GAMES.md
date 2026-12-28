@@ -25,4 +25,4 @@ When the owner says **“Find new games”**, discover games **not already in th
 ## 4. Delivery and handoff
 
 - Document accepted and declined games, rationale, official source links, check dates, and limitations in [PROJECT_STATE.md](PROJECT_STATE.md). Keep a current-state summary and avoid treating outdated historical notes as standing rules.
-- Queue approved additions in [Pending updates](PROJECT_STATE.md#pending-updates) for the next requested update or `Update games`. Follow the latest [AI Repo Framework](https://github.com/IrishStevo/ai-repo-framework) for delivery.
+- Queue approved additions in [Pending updates](PROJECT_STATE.md#pending-updates) for the next explicitly authorized update or `Update games`. Discovery or selection alone does not authorize a commit or ZIP. `Update games` authorizes direct publication of the validated update to `main`; if direct publication is unavailable, offer ZIP delivery and generate it only with the owner's approval. Follow the latest [AI Repo Framework](https://github.com/IrishStevo/ai-repo-framework) for delivery.
