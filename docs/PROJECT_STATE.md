@@ -2,20 +2,140 @@
 
 This file holds **working context for future chats**, separate from the reader-facing [game list](../games/README.md). Follow the latest [AI Repo Framework](https://github.com/IrishStevo/ai-repo-framework) and the project-specific [README](../README.md#chatgpt-instructions) before repo work.
 
-## Current state — December 15, 2026
+## Current state — December 28, 2026
+
+- **106 Possible Games, 51 Early Access, 32 Coming Soon: 189 candidates; 25 Played; 214 total.** Both active snapshots cover 157 review-bearing candidates.
+- Latest full `Update games` refresh: **December 28, 2026** Pacific time. All 189 candidate listings (including the six approved additions) checked for release status; all 157 released candidates have current review observations; 142 have usable game-specific 30-day average concurrent players. Fifteen unavailable activity observations are marked `n/a`, not zero stars.
+- **Source baseline:** GitHub `main` commit `6dd834da864a070d6eba7376176ecf47d5e651e2`. Eight tracked source files; the complete eight-file update ZIP is prepared for owner deployment, not pushed directly. The framework and runbooks remain unchanged. Prior framework migration is complete; earlier dated notes are historical, not current instructions or pending deployment checkpoints.
+- No removals, new discovery, or Played transfers. The 10 owner-removed entries and 26 explicitly declined suggestions remain excluded.
+
+## Pending updates
+
+None. The six owner-approved additions from the preceding discovery run were applied and deduplicated; no remaining selections were approved. The other discovery suggestions were not added and were not explicitly declined permanently. Queue future individually approved additions and Played transfers here.
+
+## Next steps
+
+Deploy the December 28 package with the provided baseline-checked command and confirm the push; verify the entire remote tree and file modes after deployment. Then run `Update games` or `Find new games` when requested.
+
+## December 28, 2026 — full Update games
+
+### Approved additions
+
+The owner selected discovery shortlist numbers **1, 2, 11, 14, 16, 18**. The six selected games were added following status, Steam links, review and activity verification. No other discovery items were inserted. New scores have no previous active comparison.
+
+| Section | Game | Steam app ID | Review | Avg. players / stars | Release timing and caveats |
+| :--- | :--- | ---: | :--- | :--- | :--- |
+| Possible Games | [Mars First Logistics](https://store.steampowered.com/app/1532200/) | 1532200 | 94% / 2,488 English | 43.22 / ☆☆☆ | Full release Sep 25, 2025. |
+| Possible Games | [The Riftbreaker](https://store.steampowered.com/app/780310/) | 780310 | 90% / 9,643 English | 602.95 / ★☆☆ | Full release Oct 14, 2021. |
+| Early Access | [Stonewards](https://store.steampowered.com/app/4502710/) | 4502710 | 94% / 1,097 Overall | n/a / n/a | Aug 11, 2026; Aug 2027. Developer estimates 9–12 months from Aug 11, 2026; upper end Aug 2027 (derived). |
+| Early Access | [Backrooms: Escape Together](https://store.steampowered.com/app/2141730/) | 2141730 | 89% / 15,752 English | 620.06 / ★☆☆ | Oct 18, 2022; n/a. Original couple-of-years estimate expired; no verified replacement target. |
+| Early Access | [Stationeers](https://store.steampowered.com/app/544550/) | 544550 | 88% / 6,061 English | 401.34 / ★☆☆ | Dec 12, 2017; n/a. Developer makes 1.0 contingent on readiness and community feedback; no usable target. |
+| Coming Soon | [Nighthold](https://store.steampowered.com/app/3376960/) | 3376960 | Not released | Not applicable | EA Jan 25, 2027. Developer launch announcement: https://steamcommunity.com/app/3376960/allnews/ |
+
+### Section transfers
+
+Six titles released publicly after the previous refresh; no Early Access → Possible Games changes verified this run. The official Steam listings give the actual dates and EA status, with independently refreshed review figures. No duplicates or changes to Played.
+
+| Game | Old → new section | Release timing | Review | Avg. players / stars |
+| :--- | :--- | :--- | :--- | :--- |
+| [Dumpster Gang](https://store.steampowered.com/app/2870790/) | Coming Soon → Possible Games | Dec 3, 2026 full release. | 97% / 1,161 English | n/a |
+| [GONE DIGGING](https://store.steampowered.com/app/4247230/) | Coming Soon → Possible Games | Dec 14, 2026 full release. | 82% / 23 Overall | n/a |
+| [Hela: of Mice & Magic](https://store.steampowered.com/app/3161310/) | Coming Soon → Possible Games | Dec 1, 2026 full release. | 70% / 715 Overall | n/a |
+| [A Game About Digging A Hole Together](https://store.steampowered.com/app/4018610/) | Coming Soon → Possible Games | Dec 4, 2026 full release. | 61% / 302 Overall | n/a |
+| [TROLLHEIM: GNOMES](https://store.steampowered.com/app/4139890/) | Coming Soon → Early Access | Dec 7, 2026; 1.0 Jun 2028 (derived). Developer estimates 12–18 months from Dec 7, 2026; upper end June 2028 (derived). | 87% / 824 Overall | 1144.94 / ★★☆ |
+| [Blind Descent](https://store.steampowered.com/app/1209970/) | Coming Soon → Early Access | Dec 2, 2026; 1.0 Dec 2027 (derived). Developer estimates roughly one year from Dec 2 EA launch; may extend (derived). | 71% / 469 Overall | n/a |
+
+### Early Access and Coming Soon timeline changes
+
+Every current Early Access launch date and status checked against Steam, with indexed official developer evidence for No Rest for the Wicked; no existing Start dates changed. All current Coming Soon listings and relevant developer/publisher announcements checked. Retain previous usable targets where no more current credible replacement found; minimum-only, expired or unverified durations remain `n/a`. For derived durations use the later endpoint, not a commitment. Coming Soon dates sort by upper calendar-period endpoint (season ends approximated for sorting only, without adding display precision), stable ties in prior catalog order and unknown dates alphabetized last.
+
+| Early Access game | Start | Est. End change | Provenance / caveat |
+| :--- | :--- | :--- | :--- |
+| R.E.P.O. | Feb 26, 2025 | n/a → 2027 | Developer's final 2026 devlog targets full release sometime in 2027. https://store.steampowered.com/news/app/3241660/view/708917504969277657 |
+| Windblown | Oct 24, 2024 | 2026 → Mar 4, 2027 | Motion Twin's Dec 10 announcement and latest Steam EA header give the exact date. https://steamcommunity.com/app/1911610/announcements/ |
+| No Rest for the Wicked | Apr 18, 2024 | n/a → Mar 2027 | Moon Studios' September delay announcement replaces Oct 2026 with Mar 2027; latest holiday news and official indexed listing confirm it remains in EA. https://norestforthewicked.com/news/no-rest-for-the-wicked-1-0-delay-announcement |
+| Voyagers of Nera | Sep 16, 2025 | 2027 → Early 2027 | Developer June 25 dev blog #41 specifies early 2027 for cross-platform 1.0; publisher press release confirms early 2027 consoles and Steam still has 2027. https://changelog.gg/games/voyagers-of-nera-2686630/updates/2026-06-25-dev-blog-41-a-big-announcement-for-voyagers-of-nera-de13ac667e42ed0d |
+| Aloft | Jan 15, 2025 | n/a → Early 2027 | Developer console announcement also targets PC 1.0 early 2027. https://steamcommunity.com/app/1660080/announcements/ |
+| Everwind | Mar 17, 2026 | n/a → 2027 | Publisher Bohemia Interactive's survey announcement confirms 2027 full release, overriding minimum-only store Q&A. https://www.bohemia.net/en/blog/everwind-survey |
+| StarRupture | Jan 6, 2026 | 2027 → H2 2027 | Creepy Jar CEO's Nov 25 earnings call specifies the second half of 2027 (reported by PAP); Steam still shows 2027. https://www.bankier.pl/wiadomosc/Creepy-Jar-planuje-premiere-gry-StarRupture-1-0-w-drugiej-polowie-2027-r-9234861.html |
+| Craftopia | Sep 4, 2020 | n/a → 2027 | Pocketpair's sixth-anniversary announcement targets 2027 for 1.0. https://steamcommunity.com/app/1307550/announcements |
+| System Arrival | Nov 10, 2026 | Feb 18, 2027 → Feb 10, 2027 | Today’s official Steam Leaving Early Access header and developer Q&A specify Feb 10; older indexed variant still says Feb 18; use newest direct observation. https://store.steampowered.com/app/5019800/ |
+
+- **Jump Space:** Steam currently explicitly displays Leaving Early Access: 2027; October dev update envisaged content updates throughout 2027, a provisional plan. Retain broad 2027 with uncertainty rather than an exact date or an inferred later year (https://steamcommunity.com/app/1757300/allnews/).
+- **Six Days in Fallujah:** developer roadmap still targets late 2026 at check time (official Steam store); not yet expired on Dec 28. Recheck if still in EA after year-end. **GRAVHOUNDS:** retain tentative derived May 2027 from the six-month Q&A, not a forum user's spring/summer extrapolation. **Stormforge:** retain Nov 2027 from approximately one year, consistent with fall 2027 roadmap. **Malignus:** current Steam EA Start Nov 18 takes precedence over earlier site target Nov 13; approximate Nov 2027 remains.
+
+| Coming Soon game | When change | Provenance / caveat |
+| :--- | :--- | :--- |
+| DUSTBLOOM | EA Dec 29, 2026 → EA Jan 13, 2027 | Current Steam listing; developer/publisher target, not a guarantee. https://store.steampowered.com/app/5157580/ |
+| Frostrail | EA 2027 → EA Jan 21, 2027 | Current Steam listing; developer/publisher target, not a guarantee. https://store.steampowered.com/app/3517740/ |
+| State of Decay 3 | 2027 → EA Mar 2, 2027 | Undead Labs confirms March 2 Steam Early Access and Xbox PC Game Preview. https://www.stateofdecay.com/state-of-decay-3-early-access-begins-march-2-2027/ |
+| Railborn | EA Summer 2027 → EA Spring 2027 | Dec 1 Washbear trailer at INDIE Live Expo moves target forward from summer to spring; Steam still says 2027. https://www.gematsu.com/2026/12/railborn-launches-in-early-access-in-spring-2027 |
+| One More Depth | EA 2027 → EA Q3 2027 | Current Steam listing; developer/publisher target, not a guarantee. https://store.steampowered.com/app/3636600/ |
+| Red Rust Pioneers | EA 2026 → EA 2027 | Current Steam listing; developer/publisher target, not a guarantee. https://store.steampowered.com/app/3664440/ |
+| Rooted | EA 2027 → EA Late 2027 | Developer published a more specific late-2027 target for Steam and Epic early access. https://steamcommunity.com/app/1940080/announcements/ |
+
+- Nighthold's developer confirms EA Jan 25, 2027 (https://steamcommunity.com/app/3376960/allnews/). Turok: Origins reconfirmed Spring 2027 and announced Friend’s Pass for the entire co-op campaign (Saber Dec 10 press release: https://www.gamespress.com/en-US/SABER-INTERACTIVE-REVEALS-FRIENDS-PASS-ORIGINAL-TUROK-TRIBUTE-LEVELS-F). Chrono Odyssey Q2 2027 remains based on official Nov 2 publisher press release (https://www.gamespress.com/en-US/Chrono-Odyssey-Is-Back-Watch-an-Uncut-Chrono-Gate-Boss-Fight-With-More) despite age-gated/TBA on Steam. LIVING HELL remains 2027 without EA prefix; developer is considering, but has not confirmed, EA. Guild Wars 3's fall 2027 beta is not a first public release date. Unchanged dates are preserved unless superseded by current official metadata or announcement. Steam store app links in the catalog document each status; external announcements checked through public indexed sources (not an exhaustive audit of all developer channels).
+
+### Review snapshot and source access
+
+- 142 direct Steam all-time summaries and 15 age-gated indexed official Steam summaries; every released title checked December 28, 2026. Source scope is English where separately available, otherwise Overall. No scope changes for previously active titles. No recent-review totals substituted. The displayed `k` counts are half-up rounded; exact counts determine sort. Direct pages generally crawled today; Afterblast yesterday. Age-gated pages may lag; below are the exact indexed URLs and observed crawl labels.
+- Notable review score movements (at least four points): Arctic Drive: 72% → 79% (Overall, 186 → 363 total reviews); Fearwoods: 100% → 79% (Overall, 18 → 123 total reviews). Routine changes recorded in the review snapshot, not in the chat summary.
+- Steam may omit off-topic review activity from the displayed all-time score; the source flags this for Dying Light, Space Engineers, Starbound, Slay the Spire 2, Craftopia. Use Steam's displayed summary instead of recalculating scores.
+
+| Game | Indexed page crawl relative to check | Source |
+| :--- | :--- | :--- |
+| Dying Light | today | [Indexed official listing](https://store.steampowered.com/app/239140/Dying_Light/?cc=us&l=english) |
+| GTFO | today | [Indexed official listing](https://store.steampowered.com/app/493520/GTFO/A1%2C?l=english) |
+| State of Decay 2 | today | [Indexed official listing](https://store.steampowered.com/app/495420/State_of_Decay_2/%20?l=english) |
+| Aliens: Fireteam Elite | 2 days ago | [Indexed official listing](https://store.steampowered.com/app/1549970/Aliens%3A_Fireteam_Elite/) |
+| Borderlands 3 | yesterday | [Indexed official listing](https://store.steampowered.com/app/397540/Borderlands-3/?l=english) |
+| The Division 2 | today | [Indexed official listing](https://store.steampowered.com/app/2221490.?l=english) |
+| The Ascent | today | [Indexed official listing](https://store.steampowered.com/app/979690/the_ascent/?l=english) |
+| Dead Island 2 | today | [Indexed official listing](https://store.steampowered.com/app/934700/Dead_Island_2/-?l=english) |
+| Fallout 76 | last week | [Indexed official listing](https://store.steampowered.com/app/1151340?l=english) |
+| Dune: Awakening | today | [Indexed official listing](https://store.steampowered.com/app/1172710/Dune_Awakening/The) |
+| Ghost Recon Breakpoint | today | [Indexed official listing](https://store.steampowered.com/app/2231380/Tom_Clancys_Ghost_Recon_Breakpoint/I?l=english) |
+| Gears of War: E-Day | today | [Indexed official listing](https://store.steampowered.com/app/3010850/%20Gears_of_War_EDay/%E2%80%9C%20rel%3D) |
+| Battlefield 6 | last week | [Indexed official listing](https://store.steampowered.com/app/2807960/Battlefield_6) |
+| Call of Duty: Modern Warfare 4 | today | [Indexed official listing](https://store.steampowered.com/app/4435490/Call_of_Duty_Modern_Warfare_4?l=english) |
+| No Rest for the Wicked | today | [Indexed official listing](https://store.steampowered.com/app/1371980/_/_/) |
+
+### Popularity movements
+
+The independent app-specific Steam Charts rolling means were checked for every active title. 142 accepted dated observations (November 30–December 28, within 30 days of the check); 15 unavailable means remain `n/a` per the snapshot. No peak/current/other-app substitution. In particular Modern Warfare 4's shared franchise hub cannot be used. Ratings: ☆☆☆ 28, ★☆☆ 51, ★★☆ 52, ★★★ 11, n/a 15. Star movements for existing active rows:
+
+| Game | Prior stars | Current stars | Prior avg. players | Current avg. players |
+| :--- | :---: | :---: | ---: | ---: |
+| [Gunfire Reborn](https://steamcharts.com/app/1217060) | ★☆☆ | ★★☆ | 738.78 | 1825.94 |
+| [over the hill](https://steamcharts.com/app/2929250) | ★★☆ | ★☆☆ | 1349.78 | 769.23 |
+| [Unrailed!](https://steamcharts.com/app/1016920) | ☆☆☆ | ★☆☆ | 99.89 | 148.56 |
+| [PowerWash Simulator 2](https://steamcharts.com/app/2968420) | ★☆☆ | ★★☆ | 980.75 | 1469.26 |
+| [Rotwood](https://steamcharts.com/app/2015270) | ★☆☆ | ☆☆☆ | 107.73 | 76.37 |
+| [Void Crew](https://steamcharts.com/app/1063420) | ☆☆☆ | ★☆☆ | 70.07 | 113.60 |
+| [Lightyear Frontier](https://steamcharts.com/app/1677110) | ★★☆ | ★☆☆ | 1669.06 | 785.66 |
+| [Aliens: Fireteam Elite](https://steamcharts.com/app/1549970) | ★☆☆ | ☆☆☆ | 113.21 | 75.59 |
+| [Len's Island](https://steamcharts.com/app/1335830) | ☆☆☆ | ★☆☆ | 63.60 | 125.37 |
+| [Outbound](https://steamcharts.com/app/2681030) | ☆☆☆ | ★☆☆ | 67.92 | 114.13 |
+| [Warhammer 40,000: Darktide](https://steamcharts.com/app/1361210) | ★★☆ | ★★★ | 5094.08 | 11340.25 |
+| [The Ascent](https://steamcharts.com/app/979690) | ★☆☆ | ☆☆☆ | 127.98 | 85.40 |
+| [HumanitZ](https://steamcharts.com/app/1766060) | ★★☆ | ★☆☆ | 1213.23 | 901.38 |
+| [Phasmophobia](https://steamcharts.com/app/739630) | ★★☆ | ★★★ | 8813.71 | 10252.80 |
+| [Tinkerlands](https://steamcharts.com/app/2617700) | ☆☆☆ | ★☆☆ | 69.73 | 264.88 |
+| [Stormforge](https://steamcharts.com/app/2826790) | ★☆☆ | ☆☆☆ | 271.49 | 78.08 |
+| [Witchspire](https://steamcharts.com/app/2679100) | ★☆☆ | ☆☆☆ | 133.98 | 87.22 |
+| [Voyagers of Nera](https://steamcharts.com/app/2686630) | ☆☆☆ | ★☆☆ | 51.49 | 307.48 |
+| [Aloft](https://steamcharts.com/app/1660080) | ☆☆☆ | ★☆☆ | 94.72 | 114.14 |
+| [Afterblast](https://steamcharts.com/app/1338490) | n/a | ☆☆☆ | n/a | 8.85 |
+| [ATMOSFAR](https://steamcharts.com/app/1798230) | ★☆☆ | ☆☆☆ | 421.08 | 96.04 |
+
+`n/a` transitions reflect availability, not player movement. Afterblast’s formerly inaccessible 30-day mean is accessible again; prior lost observation was 3.36 on Nov 8.
+
+## December 15, 2026 — previous handoff (historical)
 
 - 100 Possible Games, 46 Early Access, 37 Coming Soon: 183 candidates; 25 Played; 208 total. Both active snapshots cover 146 games.
 - Latest full `Update games` refresh: November 30, 2026. Abiotic Factor moved to Played in the December 14 update, without a new metrics refresh.
 - **AI Repo Framework migration — completed and verified.** The owner applied and pushed the documentation-only migration at VaultNap commit [`809aaedd64dc306c863a3a47580207db31b192c9`](https://github.com/IrishStevo/vaultnap/commit/809aaedd64dc306c863a3a47580207db31b192c9). The December 14, 2026 post-migration audit verified deployment; on December 15, GitHub `main` was rechecked at that commit and all eight files in the owner-supplied archive matched the remote Git blob fingerprints. The game catalog, observations, exclusions, history and commands were retained. Baseline: VaultNap commit `30a4c48a7c0abe82814701893c9ce75eee40b911`; framework commit `96e8028879283380b3f97993c0648e9bd7119964` at migration (always retrieve the latest version for future work).
 - Earlier dated notes are historical, not current workflow instructions or pending deployment checkpoints. The framework and current project instructions govern.
-
-## Pending updates
-
-None. Queue individually approved additions and Played transfers here for the next requested update or `Update games`.
-
-## Next steps
-
-Run `Update games` or `Find new games` when requested. The framework migration is complete and requires no further migration or deployment work. No game research or refresh was performed for the migration or the December 15 documentation correction.
 
 ## December 14, 2026 — Abiotic Factor
 
