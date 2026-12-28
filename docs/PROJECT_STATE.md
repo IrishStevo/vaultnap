@@ -4,19 +4,32 @@ This file holds **working context for future chats**, separate from the reader-f
 
 ## Current state — December 28, 2026
 
-- **106 Possible Games, 51 Early Access, 32 Coming Soon: 189 candidates; 25 Played; 214 total.** Both active snapshots cover 157 review-bearing candidates.
-- Latest full `Update games` refresh: **December 28, 2026** Pacific time. All 189 candidate listings (including the six approved additions) checked for release status; all 157 released candidates have current review observations; 142 have usable game-specific 30-day average concurrent players. Fifteen unavailable activity observations are marked `n/a`, not zero stars.
-- **Latest catalog update — deployed and verified:** The owner pushed the December 28 update at [`c3d91d67a467051a4977bae09cefc0827e0a0df2`](https://github.com/IrishStevo/vaultnap/commit/c3d91d67a467051a4977bae09cefc0827e0a0df2), based on `6dd834da864a070d6eba7376176ecf47d5e651e2`. All eight remote file paths, blob fingerprints and modes matched the prepared eight-file ZIP. Prior framework migration is complete; earlier dated notes are historical, not current instructions or pending deployment checkpoints.
+- **107 Possible Games, 52 Early Access, 32 Coming Soon: 191 candidates; 25 Played; 216 total.** Both active snapshots cover 159 review-bearing candidates.
+- Latest full `Update games` refresh: **December 28, 2026** Pacific time (189 candidates and 157 released titles at that refresh). Subsequent approved additions the same day: Teardown and Dirt Town, checked individually, without refreshing any existing observations. Current active snapshots: 159 review observations, 143 usable game-specific 30-day average concurrent players, 16 unavailable (`n/a`, not zero stars).
+- **Earlier December 28 full catalog update — deployed and verified:** The owner pushed the December 28 update at [`c3d91d67a467051a4977bae09cefc0827e0a0df2`](https://github.com/IrishStevo/vaultnap/commit/c3d91d67a467051a4977bae09cefc0827e0a0df2), based on `6dd834da864a070d6eba7376176ecf47d5e651e2`. All eight remote file paths, blob fingerprints and modes matched the prepared eight-file ZIP. Prior framework migration is complete; earlier dated notes are historical, not current instructions or pending deployment checkpoints.
 - **Delivery preference, December 28:** The owner confirmed direct commits are preferred, with ZIP delivery as a fallback. Invoking `Update games` now explicitly authorizes one validated, atomic, expected-head, fast-forward-only commit to `main` and complete post-publication remote verification. Do not deliver a ZIP routinely; if direct publication is unavailable, report the blocker and offer a ZIP, generating it only with explicit owner approval or when requested instead. Other repository writes still require explicit authorization. This is a documentation-only change to the workflow; no new game research or metrics refresh. Framework version checked: `3c7f3ba465af80c74e7f0dea7dd970962f9ca554`.
-- No removals, new discovery, or Played transfers. The 10 owner-removed entries and 26 explicitly declined suggestions remain excluded.
+- **Latest approved additions:** Teardown and Dirt Town; the owner provided both links, approved immediate insertion, and explicitly requested a direct commit. No removals, newly researched unapproved candidates, or Played transfers. The 10 owner-removed entries and 26 explicitly declined suggestions remain excluded.
 
 ## Pending updates
 
-None. The six owner-approved additions from the preceding discovery run were applied and deduplicated; no remaining selections were approved. The other discovery suggestions were not added and were not explicitly declined permanently. Queue future individually approved additions and Played transfers here.
+None. The six earlier owner-approved discoveries and the two later owner-provided games (Teardown and Dirt Town) were applied and deduplicated. Other discovery suggestions were not added and were not explicitly declined permanently. Queue future individually approved additions and Played transfers here.
 
 ## Next steps
 
-Run `Update games` or `Find new games` when requested. The December 28 catalog package has already been deployed and verified; no pending deployment or further game research is required. Prefer direct publication and complete verification for the next authorized update.
+Run `Update games` or `Find new games` when requested. The earlier December 28 catalog package was deployed and verified; the two-game addition is an explicitly authorized direct update. Recheck the full repository after publication. No pending game additions or further refresh requested.
+
+## December 28, 2026 — owner-approved Teardown and Dirt Town additions
+
+- **Owner request:** After discussing both owner-provided Steam links, explicitly add them now and commit when ready. Baseline: `2c4c7fed990c764ecc0e18c6e1254d16d3177189`, the verified direct-commit workflow change. Neither game was in any of the four catalog sections, historical snapshots, pending list or exclusion records. No other candidates researched or inserted; no full refresh requested or performed.
+- **Counts:** 107 Possible Games + 52 Early Access + 32 Coming Soon = 191 candidates; 25 Played unchanged; 216 total. Reconcile both snapshots to 159 active entries. All earlier exact review values, activity means, observation dates, links, descriptions, timelines, historical records and Played rows preserved.
+
+| Section | Game | App ID | Review (all-time English) | Mean / popularity | Release and co-op verification |
+| :--- | :--- | ---: | :--- | :--- | :--- |
+| Possible Games | [Teardown](https://store.steampowered.com/app/1167630/Teardown/) | 1167630 | 95% / 77,871 | 2212.57 / ★★☆ | Full release Apr 21, 2022. Official free online multiplayer update Mar 12, 2026; up to 12 players, base campaign plus sandbox. No mods required. Campaign progression advances for host only. |
+| Early Access | [Dirt Town](https://store.steampowered.com/app/5275590/Dirt_Town/) | 5275590 | 96% / 4,110 | n/a / n/a | EA Start Dec 4, 2026; Est. End n/a: developer gives no duration or 1.0 target. Native online co-op up to four. Current build includes mining, road construction and heavy machines. |
+
+- **Sources/check date:** Direct Steam listings checked December 28, 2026 Pacific time, both exposing all-time English summaries. Teardown official [multiplayer FAQ](https://www.teardowngame.com/faq.html), [developer launch press release](https://www.gamespress.com/en-US/DROP-THE-BOOM-TEARDOWN-S-ONLINE-MULTIPLAYER-UPDATE-BLASTS-ONTO-STEAM-T) and [Co-Optimus PC co-op listing](https://www.co-optimus.com/game/18021/pc/teardown.html) establish native campaign co-op. Dirt Town official Steam Early Access Q&A gives no usable target and confirms four-player online co-op; gameplay/saves are a shared sandbox, not a promised full-release campaign or verified individual progression.
+- **Independent activity:** [Teardown Steam Charts](https://steamcharts.com/app/1167630) displayed 2,212.57 average concurrent players over the last 30 days (observation timestamp 2026-12-28 16:05:17 UTC); ★★☆. [Dirt Town Steam Charts](https://steamcharts.com/app/5275590) was inaccessible; [SteamDB](https://steamdb.info/app/5275590/charts/) displayed live and peak counts, but a reliable game-specific 30-day mean was not accessible. The game has been released for less than 30 days; no extrapolation from peaks, live counts or partial-month averages. Use n/a, not zero stars.
 
 ## December 28, 2026 — full Update games
 

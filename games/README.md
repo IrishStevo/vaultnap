@@ -22,6 +22,7 @@ Games currently considered ready for us to play.
 | [The Forest](https://store.steampowered.com/app/242760/The_Forest/) | Horror survival crafter | 95% | 179.1k | ★★☆ |
 | [Risk of Rain 2](https://store.steampowered.com/app/632360/Risk_of_Rain_2/) | Roguelike action shooter | 95% | 166.5k | ★★☆ |
 | [Don't Starve Together](https://store.steampowered.com/app/322330/Dont_Starve_Together/) | Gothic wilderness survival crafting | 95% | 83.2k | ★★★ |
+| [Teardown](https://store.steampowered.com/app/1167630/Teardown/) | Physics-based destruction and heist puzzles | 95% | 77.9k | ★★☆ |
 | [Gunfire Reborn](https://store.steampowered.com/app/1217060/Gunfire_Reborn/) | Roguelite FPS RPG | 95% | 37.0k | ★★☆ |
 | [Barotrauma](https://store.steampowered.com/app/602960/Barotrauma/) | Submarine crew survival horror | 95% | 29.7k | ★★☆ |
 | [over the hill](https://store.steampowered.com/app/2929250/over_the_hill/) | Cooperative off-road exploration adventure | 95% | 6.2k | ★☆☆ |
@@ -133,6 +134,7 @@ Games in Early Access that may need more development before we play.
 | :--- | :--- | ---: | ---: | :---: | :--- | :--- |
 | [R.E.P.O.](https://store.steampowered.com/app/3241660/REPO/) | Physics-based co-op horror scavenging | 96% | 145.0k | ★★★ | Feb 26, 2025 | 2027 |
 | [Far Far West](https://store.steampowered.com/app/3124540/Far_Far_West/) | Supernatural Western bounty-hunting shooter | 96% | 24.3k | ★★☆ | Apr 28, 2026 | Apr 2027 |
+| [Dirt Town](https://store.steampowered.com/app/5275590/Dirt_Town/) | Physics-based excavation and road construction | 96% | 4.1k | n/a | Dec 4, 2026 | n/a |
 | [Phasmophobia](https://store.steampowered.com/app/739630/) | Cooperative paranormal investigation horror | 94% | 362.4k | ★★★ | Sep 18, 2020 | H2 2027 |
 | [Stonewards](https://store.steampowered.com/app/4502710/) | Dwarven mining and fortress defense | 94% | 1.1k | n/a | Aug 11, 2026 | Aug 2027 |
 | [Slay the Spire 2](https://store.steampowered.com/app/2868840/) | Cooperative roguelike card deckbuilding | 93% | 87.2k | ★★★ | Mar 5, 2026 | 2028 |

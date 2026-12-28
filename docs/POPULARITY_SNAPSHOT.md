@@ -18,7 +18,7 @@ This is a dated, **independent of reviews** companion to the `Popularity` column
 
 ## Active popularity measurements — retrieved December 28, 2026
 
-**Coverage:** 106 Possible Games + 51 Early Access = **157 entries**. Ratings: **☆☆☆** 28, **★☆☆** 51, **★★☆** 52, **★★★** 11, **n/a** 15. Verified 142 app-specific means (100 dated December 28, 42 earlier). Every source was checked December 28; the underlying Steam Charts observation timestamps range from November 30 to December 28 and remain within 30 days. Earlier observations: 2026-11-30: Good Heavens!; 2026-12-06: Cure - A Hospital Simulator; 2026-12-13: Afterblast; 2026-12-14: Totally Safe Moon Project, Echoes of Elysium; 2026-12-16: ATMOSFAR; 2026-12-17: Swords 'n Magic and Stuff, Delverium; 2026-12-20: Firefighting Simulator: Ignite, Witchspire; 2026-12-21: Zombie Army 4: Dead War, Ranch Simulator; 2026-12-23: Mycopunk; 2026-12-25: Trash Day; 2026-12-26: Ale & Tale Tavern, Abyssus, Eden Crafters, Construction Simulator, Stormforge, Saleblazers, ASKA, Wild Woods; 2026-12-27: Dinkum, The Riftbreaker, Void Crew, HELLCARD, House Flipper 2, Wildmender, Misery, Lightyear Frontier, Len's Island, Smalland: Survive the Wilds, Solarpunk, The Lord of the Rings: Return to Moria, Gears of War: E-Day, Romestead, Tinkerlands, Jump Space, Fast Food Simulator, Aloft, Everwind, Six Days in Fallujah. The remaining 15 are unavailable and explicitly marked `n/a`.
+**Coverage:** 107 Possible Games + 52 Early Access = **159 entries**. Ratings: **☆☆☆** 28, **★☆☆** 51, **★★☆** 53, **★★★** 11, **n/a** 16. Verified 143 app-specific means (101 dated December 28, 42 earlier). The 157 earlier entries were checked during the December 28 full refresh; Teardown and Dirt Town were checked separately later that day, with existing observations retained; the underlying Steam Charts observation timestamps range from November 30 to December 28 and remain within 30 days. Earlier observations: 2026-11-30: Good Heavens!; 2026-12-06: Cure - A Hospital Simulator; 2026-12-13: Afterblast; 2026-12-14: Totally Safe Moon Project, Echoes of Elysium; 2026-12-16: ATMOSFAR; 2026-12-17: Swords 'n Magic and Stuff, Delverium; 2026-12-20: Firefighting Simulator: Ignite, Witchspire; 2026-12-21: Zombie Army 4: Dead War, Ranch Simulator; 2026-12-23: Mycopunk; 2026-12-25: Trash Day; 2026-12-26: Ale & Tale Tavern, Abyssus, Eden Crafters, Construction Simulator, Stormforge, Saleblazers, ASKA, Wild Woods; 2026-12-27: Dinkum, The Riftbreaker, Void Crew, HELLCARD, House Flipper 2, Wildmender, Misery, Lightyear Frontier, Len's Island, Smalland: Survive the Wilds, Solarpunk, The Lord of the Rings: Return to Moria, Gears of War: E-Day, Romestead, Tinkerlands, Jump Space, Fast Food Simulator, Aloft, Everwind, Six Days in Fallujah. The remaining 16 are unavailable and explicitly marked `n/a`.
 
 | Section | Game | Steam app | Avg. players, last 30 days | Popularity | Steam Charts source | Checked |
 | :--- | :--- | ---: | ---: | :---: | :--- | :--- |
@@ -30,6 +30,7 @@ This is a dated, **independent of reviews** companion to the `Popularity` column
 | Possible Games | The Forest | 242760 | 4625.66 | ★★☆ | [Steam Charts](https://steamcharts.com/app/242760) | 2026-12-28 |
 | Possible Games | Risk of Rain 2 | 632360 | 6215.53 | ★★☆ | [Steam Charts](https://steamcharts.com/app/632360) | 2026-12-28 |
 | Possible Games | Don't Starve Together | 322330 | 25811.87 | ★★★ | [Steam Charts](https://steamcharts.com/app/322330) | 2026-12-28 |
+| Possible Games | Teardown | 1167630 | 2212.57 | ★★☆ | [Steam Charts](https://steamcharts.com/app/1167630) | 2026-12-28 |
 | Possible Games | Gunfire Reborn | 1217060 | 1825.94 | ★★☆ | [Steam Charts](https://steamcharts.com/app/1217060) | 2026-12-28 |
 | Possible Games | Barotrauma | 602960 | 6119.23 | ★★☆ | [Steam Charts](https://steamcharts.com/app/602960) | 2026-12-28 |
 | Possible Games | over the hill | 2929250 | 769.23 | ★☆☆ | [Steam Charts](https://steamcharts.com/app/2929250) | 2026-12-28 |
@@ -130,6 +131,7 @@ This is a dated, **independent of reviews** companion to the `Popularity` column
 | Possible Games | A Game About Digging A Hole Together | 4018610 | n/a | n/a | [Steam Charts](https://steamcharts.com/app/4018610) | 2026-12-28 |
 | Early Access | R.E.P.O. | 3241660 | 19450.50 | ★★★ | [Steam Charts](https://steamcharts.com/app/3241660) | 2026-12-28 |
 | Early Access | Far Far West | 3124540 | 2380.05 | ★★☆ | [Steam Charts](https://steamcharts.com/app/3124540) | 2026-12-28 |
+| Early Access | Dirt Town | 5275590 | n/a | n/a | [Steam Charts](https://steamcharts.com/app/5275590) | 2026-12-28 |
 | Early Access | Phasmophobia | 739630 | 10252.80 | ★★★ | [Steam Charts](https://steamcharts.com/app/739630) | 2026-12-28 |
 | Early Access | Stonewards | 4502710 | n/a | n/a | [Steam Charts](https://steamcharts.com/app/4502710) | 2026-12-28 |
 | Early Access | Slay the Spire 2 | 2868840 | 74610.78 | ★★★ | [Steam Charts](https://steamcharts.com/app/2868840) | 2026-12-28 |
@@ -182,7 +184,7 @@ This is a dated, **independent of reviews** companion to the `Popularity` column
 
 ## Unavailable or stale observations
 
-These games have no verified game-specific 30-day average for the **December 28, 2026** refresh. `n/a` does not mean zero activity.
+These games have no verified game-specific 30-day average for the **December 28, 2026** full refresh or the subsequent approved additions that day. `n/a` does not mean zero activity.
 
 | Game | Reason |
 | :--- | :--- |
@@ -192,6 +194,7 @@ These games have no verified game-specific 30-day average for the **December 28,
 | Hela: of Mice & Magic | App-specific Steam Charts 30-day average inaccessible; no reliable replacement found. |
 | Call of Duty: Modern Warfare 4 | App-specific Steam Charts 30-day average inaccessible; no reliable replacement found. Shared Call of Duty hub cannot be substituted. |
 | A Game About Digging A Hole Together | App-specific Steam Charts 30-day average inaccessible; no reliable replacement found. |
+| Dirt Town | App-specific Steam Charts 30-day average inaccessible; SteamDB exposes current and peak counts but not a verified 30-day mean. Released Dec 4, 2026; less than 30 days of release history as of check. No substitute from peaks or partial-month averages. |
 | Stonewards | App-specific Steam Charts 30-day average inaccessible; no reliable replacement found. |
 | Undead Development 2 | App-specific Steam Charts 30-day average inaccessible; no reliable replacement found. |
 | GRAVHOUNDS | App-specific Steam Charts 30-day average inaccessible; no reliable replacement found. |

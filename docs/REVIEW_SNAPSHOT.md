@@ -2,8 +2,8 @@
 
 This file records the **exact all-time Steam review totals** behind the `Percent` and `Count` columns of [Possible Games and Early Access](../games/README.md). This is a **dated snapshot**, not a continuously updated feed.
 
-- **Active coverage:** 106 Possible Games + 51 Early Access = **157 games**, each represented once and ordered as in the catalog.
-- **Measurement dates:** 142 direct Steam all-time summaries and 15 indexed official Steam all-time summaries retrieved on **December 28, 2026** Pacific time. Direct pages were crawled that day except Afterblast (one day earlier); indexed pages may lag by up to one week. All 157 active review-bearing titles have a refreshed observation. Individual source scope, access and check dates are below; precise indexed URLs and crawl caveats are recorded in PROJECT_STATE.md.
+- **Active coverage:** 107 Possible Games + 52 Early Access = **159 games**, each represented once and ordered as in the catalog.
+- **Measurement dates:** 144 direct Steam all-time summaries and 15 indexed official Steam all-time summaries checked on **December 28, 2026** Pacific time. The 157 prior observations are from that day’s full refresh; Teardown and Dirt Town were checked later that day during a separately authorized addition. Direct pages were crawled that day except Afterblast (one day earlier); indexed pages may lag by up to one week. Existing observations were not refreshed again for the two-game addition. Individual source scope, access and check dates are below; precise indexed URLs and crawl caveats are recorded in PROJECT_STATE.md.
 - **Review scope:** Prefer Steam's *all-time English-language* positive percentage and exact count; otherwise use all-time *Overall*. `Indexed Steam` indicates an indexed official Steam result was used because direct reading was unavailable or age-gated, and indexing may lag the observation date. No recent-30-day totals were substituted.
 - **Precision:** Exact count below 1,000, otherwise one decimal `k` with half-up rounding in `games/README.md`. Ranking always uses exact review counts as tiebreakers.
 - **Source:** Each record's primary source is `https://store.steampowered.com/app/<Steam App ID>/`; game-specific indexed Steam listings supplied age-gated reviews. Individual historical timestamps are preserved when current values are unavailable.
@@ -21,6 +21,7 @@ This file records the **exact all-time Steam review totals** behind the `Percent
 | Possible Games | The Forest | 242760 | 95% | 179,080 | English | Steam | 2026-12-28 |
 | Possible Games | Risk of Rain 2 | 632360 | 95% | 166,543 | English | Steam | 2026-12-28 |
 | Possible Games | Don't Starve Together | 322330 | 95% | 83,233 | English | Steam | 2026-12-28 |
+| Possible Games | Teardown | 1167630 | 95% | 77,871 | English | Steam | 2026-12-28 |
 | Possible Games | Gunfire Reborn | 1217060 | 95% | 37,001 | English | Steam | 2026-12-28 |
 | Possible Games | Barotrauma | 602960 | 95% | 29,658 | English | Steam | 2026-12-28 |
 | Possible Games | over the hill | 2929250 | 95% | 6,178 | English | Steam | 2026-12-28 |
@@ -121,6 +122,7 @@ This file records the **exact all-time Steam review totals** behind the `Percent
 | Possible Games | A Game About Digging A Hole Together | 4018610 | 61% | 302 | Overall | Steam | 2026-12-28 |
 | Early Access | R.E.P.O. | 3241660 | 96% | 144,982 | English | Steam | 2026-12-28 |
 | Early Access | Far Far West | 3124540 | 96% | 24,304 | English | Steam | 2026-12-28 |
+| Early Access | Dirt Town | 5275590 | 96% | 4,110 | English | Steam | 2026-12-28 |
 | Early Access | Phasmophobia | 739630 | 94% | 362,438 | English | Steam | 2026-12-28 |
 | Early Access | Stonewards | 4502710 | 94% | 1,097 | Overall | Steam | 2026-12-28 |
 | Early Access | Slay the Spire 2 | 2868840 | 93% | 87,164 | English | Steam | 2026-12-28 |
