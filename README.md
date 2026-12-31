@@ -1,7 +1,7 @@
 # VaultNap
 
 ```text
-Name this chat "VaultNap". Continue my project at https://github.com/IrishStevo/vaultnap. Read and follow the latest https://github.com/IrishStevo/ai-repo-framework, then read the project's README.md and project documentation before proceeding.
+Continue my project at https://github.com/IrishStevo/vaultnap. Read and follow the latest https://github.com/IrishStevo/ai-repo-framework, then read the project's README.md and project documentation before proceeding.
 ```
 
 ## Pending updates
